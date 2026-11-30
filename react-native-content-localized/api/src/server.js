@@ -96,8 +96,8 @@ app.get('/feed', async (req, res) => {
   // Only promos are translated. Posts, names and bios are written by users and shown as written,
   // so they are never sent to the model at all.
   const promos = await translated(req, res, items.filter((i) => i.kind === 'promo'), FIELDS.promo);
-  const translated = new Map(promos.map((p) => [p.id, p]));
-  res.json(items.map((i) => translated.get(i.id) ?? i));
+  const promoById = new Map(promos.map((p) => [p.id, p]));
+  res.json(items.map((i) => promoById.get(i.id) ?? i));
 });
 
 app.get('/announcements', async (req, res) => {
