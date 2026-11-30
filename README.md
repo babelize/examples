@@ -32,6 +32,7 @@ In the same run it wrote `public/locales/{en,fr,de,ja}.json`, added the next-int
 |---|---|---|---|---|
 | [nextjs-app-router](./nextjs-app-router) | Next.js 16 App Router | next-intl | [`d63ae53`](https://github.com/babelize/examples/commit/d63ae53) | [`348eb7d`](https://github.com/babelize/examples/commit/348eb7d) |
 | [static-html](./static-html) | Plain HTML, no build step | Babelize's small `i18n.js` runtime | [`e90e43b`](https://github.com/babelize/examples/commit/e90e43b) | [`425fd6c`](https://github.com/babelize/examples/commit/425fd6c) |
+| [react-native-content-localized](./react-native-content-localized) (before: [react-native-content](./react-native-content)) | Expo + Node API with database content | react-i18next for the UI; [`@babelize/sdk/server`](https://docs.babelize.co/sdk/content) for database content | [`8b4390b`](https://github.com/babelize/examples/commit/8b4390b) | [`9695cfb`](https://github.com/babelize/examples/commit/9695cfb), SDK: [`bd6d057`](https://github.com/babelize/examples/commit/bd6d057) |
 
 Coming next:
 
