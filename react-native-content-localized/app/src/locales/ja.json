@@ -3,16 +3,30 @@
     "dir": "ltr",
     "language": "ja"
   },
+  "app": {
+    "tabs": {
+      "feed": "フィード",
+      "settings": "設定",
+      "shop": "ショップ",
+      "updates": "アップデート"
+    }
+  },
   "feed-screen": {
     "feed": "フィード",
-    "likes": "♥ {itemLikes, plural, other {# 件の「いいね！」}}",
+    "liked": "いいね済み",
+    "likes": "♥ {itemLikes, plural, other {#件のいいね}}",
     "noPostsYetBeThe": "投稿はまだありません。最初の投稿をシェアしましょう！",
-    "share": "共有"
+    "share": "共有",
+    "sharingIsNotAvailable": "このデモでは共有機能を利用できません。",
+    "thisWouldOpenTheShop": "ここではショップが開きます。",
+    "whatTheCommunityIsBrewing": "コミュニティの最新情報",
+    "youLikedThisPost": "この投稿にいいねしました。"
   },
   "settings-screen": {
     "about": "情報",
     "changeTheSimulatorsLanguageIn": "シミュレータの言語を変更するには、「設定」›「一般」›「言語と地域」を開いてください。",
     "language": "言語",
+    "manageYourAccountAndPreferences": "アカウントと環境設定の管理",
     "preferences": "環境設定",
     "pushNotifications": "プッシュ通知",
     "settings": "設定",
@@ -21,6 +35,7 @@
   },
   "shop-screen": {
     "addToCart": "カートに追加",
+    "addedToCart": "カートに追加しました",
     "all": "すべて",
     "backToShop": "‹ ショップに戻る",
     "cancel": "キャンセル",
@@ -28,7 +43,9 @@
     "description": "説明",
     "editProduct": "商品を編集",
     "editingSavesToTheDatabase": "編集内容はデータベースに保存されるため、コンテンツ変更時の動作をテストできます。",
+    "freshCoffeeAndGear": "厳選されたコーヒーとギアをご自宅にお届け",
     "nothingHereYet": "まだ何もありません。",
+    "productIsInYourCart": "{name}がカートに入っています。",
     "productName": "商品名",
     "saveChanges": "変更を保存",
     "shop": "ショップ"
@@ -39,6 +56,7 @@
     "tryAgain": "もう一度試す"
   },
   "updates-screen": {
+    "newsFromTheNorthwindTeam": "Northwindチームからのニュース",
     "updates": "アップデート",
     "youreAllCaughtUp": "最新の状態です。"
   }

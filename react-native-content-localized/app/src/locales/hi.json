@@ -3,16 +3,30 @@
     "dir": "ltr",
     "language": "hi"
   },
+  "app": {
+    "tabs": {
+      "feed": "फ़ीड",
+      "settings": "सेटिंग्स",
+      "shop": "दुकान",
+      "updates": "अपडेट"
+    }
+  },
   "feed-screen": {
     "feed": "फ़ीड",
-    "likes": "♥ {itemLikes, plural, one {# लाइक} other {# लाइक्स}}",
+    "liked": "पसंद किया गया",
+    "likes": "♥ {itemLikes, plural, one {# लाइक} other {# लाइक}}",
     "noPostsYetBeThe": "अभी तक कोई पोस्ट नहीं है। कुछ शेयर करने वाले पहले व्यक्ति बनें!",
-    "share": "शेयर करें"
+    "share": "शेयर करें",
+    "sharingIsNotAvailable": "इस डेमो में शेयर करना उपलब्ध नहीं है।",
+    "thisWouldOpenTheShop": "इससे दुकान खुल जाती।",
+    "whatTheCommunityIsBrewing": "समुदाय क्या बना रहा है",
+    "youLikedThisPost": "आपने इस पोस्ट को पसंद किया।"
   },
   "settings-screen": {
     "about": "के बारे में",
     "changeTheSimulatorsLanguageIn": "Settings › General › Language & Region में सिम्युलेटर की भाषा बदलें।",
     "language": "भाषा",
+    "manageYourAccountAndPreferences": "अपना खाता और प्राथमिकताएँ प्रबंधित करें",
     "preferences": "प्राथमिकताएं",
     "pushNotifications": "पुश नोटिफिकेशन",
     "settings": "सेटिंग्स",
@@ -21,6 +35,7 @@
   },
   "shop-screen": {
     "addToCart": "कार्ट में जोड़ें",
+    "addedToCart": "कार्ट में जोड़ा गया",
     "all": "सभी",
     "backToShop": "‹ दुकान पर वापस जाएं",
     "cancel": "रद्द करें",
@@ -28,7 +43,9 @@
     "description": "विवरण",
     "editProduct": "उत्पाद संपादित करें",
     "editingSavesToTheDatabase": "संपादन डेटाबेस में सहेजता है, जिससे आप यह परीक्षण कर सकते हैं कि सामग्री बदलने पर क्या होता है।",
+    "freshCoffeeAndGear": "ताज़ा कॉफ़ी और गियर, सीधे आपके दरवाज़े पर",
     "nothingHereYet": "यहाँ अभी कुछ नहीं है।",
+    "productIsInYourCart": "{name} आपके कार्ट में है।",
     "productName": "उत्पाद का नाम",
     "saveChanges": "परिवर्तन सहेजें",
     "shop": "दुकान"
@@ -39,6 +56,7 @@
     "tryAgain": "पुनः प्रयास करें"
   },
   "updates-screen": {
+    "newsFromTheNorthwindTeam": "Northwind टीम की ओर से समाचार",
     "updates": "अपडेट",
     "youreAllCaughtUp": "आप सभी अपडेट देख चुके हैं।"
   }

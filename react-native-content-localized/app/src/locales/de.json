@@ -3,17 +3,31 @@
     "dir": "ltr",
     "language": "de"
   },
+  "app": {
+    "tabs": {
+      "feed": "Feed",
+      "settings": "Einstellungen",
+      "shop": "Shop",
+      "updates": "Updates"
+    }
+  },
   "feed-screen": {
     "feed": "Feed",
-    "likes": "♥ {itemLikes, plural, one {# „Like“} other {# „Likes“}}",
+    "liked": "Mit „Gefällt mir“ markiert",
+    "likes": "♥ {itemLikes, plural, one {# „Gefällt mir“-Angabe} other {# „Gefällt mir“-Angaben}}",
     "noPostsYetBeThe": "Noch keine Beiträge. Teile als Erster etwas!",
-    "share": "Teilen"
+    "share": "Teilen",
+    "sharingIsNotAvailable": "Teilen ist in dieser Demo nicht verfügbar.",
+    "thisWouldOpenTheShop": "Dies würde den Shop öffnen.",
+    "whatTheCommunityIsBrewing": "Was die Community gerade zubereitet",
+    "youLikedThisPost": "Dir gefällt dieser Beitrag."
   },
   "settings-screen": {
     "about": "Über",
     "api": "API",
     "changeTheSimulatorsLanguageIn": "Ändere die Sprache des Simulators unter Einstellungen › Allgemein › Sprache & Region.",
     "language": "Sprache",
+    "manageYourAccountAndPreferences": "Verwalte dein Konto und deine Einstellungen",
     "preferences": "Präferenzen",
     "pushNotifications": "Push-Benachrichtigungen",
     "settings": "Einstellungen",
@@ -22,6 +36,7 @@
   },
   "shop-screen": {
     "addToCart": "In den Warenkorb",
+    "addedToCart": "Zum Warenkorb hinzugefügt",
     "all": "Alle",
     "backToShop": "‹ Zurück zum Shop",
     "cancel": "Abbrechen",
@@ -29,7 +44,9 @@
     "description": "Beschreibung",
     "editProduct": "Produkt bearbeiten",
     "editingSavesToTheDatabase": "Änderungen werden in der Datenbank gespeichert, sodass du testen kannst, was bei Inhaltsänderungen passiert.",
+    "freshCoffeeAndGear": "Frischer Kaffee und Zubehör, direkt zu dir nach Hause geliefert",
     "nothingHereYet": "Hier gibt es noch nichts.",
+    "productIsInYourCart": "{name} befindet sich in deinem Warenkorb.",
     "productName": "Produktname",
     "saveChanges": "Änderungen speichern",
     "shop": "Shop"
@@ -40,6 +57,7 @@
     "tryAgain": "Erneut versuchen"
   },
   "updates-screen": {
+    "newsFromTheNorthwindTeam": "Neuigkeiten vom Northwind-Team",
     "updates": "Aktualisierungen",
     "youreAllCaughtUp": "Du bist auf dem neuesten Stand."
   }

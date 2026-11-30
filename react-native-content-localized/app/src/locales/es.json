@@ -3,17 +3,31 @@
     "dir": "ltr",
     "language": "es"
   },
+  "app": {
+    "tabs": {
+      "feed": "Feed",
+      "settings": "Configuración",
+      "shop": "Tienda",
+      "updates": "Actualizaciones"
+    }
+  },
   "feed-screen": {
     "feed": "Feed",
-    "likes": "♥ {itemLikes, plural, one {# Me gusta} many {# Me gusta} other {# Me gusta}}",
+    "liked": "Te gusta",
+    "likes": "♥ {itemLikes, plural, one {# Me gusta} other {# Me gusta}}",
     "noPostsYetBeThe": "Todavía no hay publicaciones. ¡Sé el primero en compartir algo!",
-    "share": "Compartir"
+    "share": "Compartir",
+    "sharingIsNotAvailable": "La función de compartir no está disponible en esta demo.",
+    "thisWouldOpenTheShop": "Esto abriría la tienda.",
+    "whatTheCommunityIsBrewing": "Lo que la comunidad está preparando",
+    "youLikedThisPost": "Te gusta esta publicación."
   },
   "settings-screen": {
     "about": "Acerca de",
     "api": "API",
     "changeTheSimulatorsLanguageIn": "Cambia el idioma del simulador en Ajustes › General › Idioma y región.",
     "language": "Idioma",
+    "manageYourAccountAndPreferences": "Administra tu cuenta y preferencias",
     "preferences": "Preferencias",
     "pushNotifications": "Notificaciones push",
     "settings": "Ajustes",
@@ -22,6 +36,7 @@
   },
   "shop-screen": {
     "addToCart": "Añadir al carrito",
+    "addedToCart": "Añadido al carrito",
     "all": "Todos",
     "backToShop": "‹ Volver a la tienda",
     "cancel": "Cancelar",
@@ -29,7 +44,9 @@
     "description": "Descripción",
     "editProduct": "Editar producto",
     "editingSavesToTheDatabase": "Los cambios se guardan en la base de datos, por lo que puedes probar qué ocurre al modificar el contenido.",
+    "freshCoffeeAndGear": "Café fresco y equipamiento, directo a tu puerta",
     "nothingHereYet": "Aún no hay nada aquí.",
+    "productIsInYourCart": "{name} está en tu carrito.",
     "productName": "Nombre del producto",
     "saveChanges": "Guardar cambios",
     "shop": "Tienda"
@@ -40,6 +57,7 @@
     "tryAgain": "Reintentar"
   },
   "updates-screen": {
+    "newsFromTheNorthwindTeam": "Noticias del equipo de Northwind",
     "updates": "Actualizaciones",
     "youreAllCaughtUp": "Estás al día."
   }

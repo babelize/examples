@@ -3,17 +3,31 @@
     "dir": "ltr",
     "language": "fr"
   },
+  "app": {
+    "tabs": {
+      "feed": "Fil",
+      "settings": "Paramètres",
+      "shop": "Boutique",
+      "updates": "Mises à jour"
+    }
+  },
   "feed-screen": {
     "feed": "Fil d'actualité",
-    "likes": "♥ {itemLikes, plural, one {# mention J'aime} many {# mentions J'aime} other {# mentions J'aime}}",
+    "liked": "Aimé",
+    "likes": "♥ {itemLikes, plural, one {# j'aime} many {# j'aime} other {# j'aime}}",
     "noPostsYetBeThe": "Aucune publication pour le moment. Soyez le premier à partager quelque chose !",
-    "share": "Partager"
+    "share": "Partager",
+    "sharingIsNotAvailable": "Le partage n'est pas disponible dans cette démo.",
+    "thisWouldOpenTheShop": "Cela ouvrirait la boutique.",
+    "whatTheCommunityIsBrewing": "Les créations de la communauté",
+    "youLikedThisPost": "Vous avez aimé cette publication."
   },
   "settings-screen": {
     "about": "À propos",
     "api": "API",
     "changeTheSimulatorsLanguageIn": "Modifiez la langue du simulateur dans Réglages › Général › Langue et région.",
     "language": "Langue",
+    "manageYourAccountAndPreferences": "Gérez votre compte et vos préférences",
     "preferences": "Préférences",
     "pushNotifications": "Notifications push",
     "settings": "Paramètres",
@@ -22,6 +36,7 @@
   },
   "shop-screen": {
     "addToCart": "Ajouter au panier",
+    "addedToCart": "Ajouté au panier",
     "all": "Tout",
     "backToShop": "‹ Retour à la boutique",
     "cancel": "Annuler",
@@ -29,7 +44,9 @@
     "description": "Description",
     "editProduct": "Modifier le produit",
     "editingSavesToTheDatabase": "Les modifications sont enregistrées dans la base de données, ce qui vous permet de tester le comportement en cas de changement de contenu.",
+    "freshCoffeeAndGear": "Café frais et équipement, livrés chez vous",
     "nothingHereYet": "Rien pour le moment.",
+    "productIsInYourCart": "{name} est dans votre panier.",
     "productName": "Nom du produit",
     "saveChanges": "Enregistrer les modifications",
     "shop": "Boutique"
@@ -40,6 +57,7 @@
     "tryAgain": "Réessayer"
   },
   "updates-screen": {
+    "newsFromTheNorthwindTeam": "Actualités de l'équipe Northwind",
     "updates": "Mises à jour",
     "youreAllCaughtUp": "Vous êtes à jour."
   }
