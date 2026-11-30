@@ -1,4 +1,5 @@
 import { Platform } from 'react-native';
+import i18n from './i18n';
 
 // The simulator reaches your machine at localhost; the Android emulator at 10.0.2.2.
 // On a real phone, set EXPO_PUBLIC_API_URL to your computer's LAN address.
@@ -44,7 +45,8 @@ export interface Announcement {
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${API_URL}${path}`, {
     ...init,
-    headers: { 'Content-Type': 'application/json', ...init?.headers },
+    // The API translates database content into the language the UI is shown in.
+    headers: { 'Content-Type': 'application/json', 'Accept-Language': i18n.language, ...init?.headers },
   });
   if (!res.ok) throw new Error(`${res.status} ${await res.text()}`);
   return res.json() as Promise<T>;

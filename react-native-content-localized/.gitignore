@@ -2,3 +2,5 @@ api/data.db
 app/.expo
 app/ios
 app/android
+api/.env
+api/translations.db

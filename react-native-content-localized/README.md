@@ -2,7 +2,12 @@
 
 A small Expo app ("Northwind", a coffee shop with a social feed) and its Node API. It's the test bed for [`@babelize/sdk/server`](https://docs.babelize.co/sdk/content): translating content that lives in a database, at runtime, without extra tables.
 
-This commit is the app **before** localization: everything is English.
+This is the **localized** copy of [react-native-content](../react-native-content). Two parts:
+
+- **UI text in the app** (buttons, titles, alerts): `npx babelize translate --to fr,es,de,ja,hi`, which set up react-i18next and wrote `app/src/locales/*.json`. The app follows the device language.
+- **Database content** (products, categories, announcements, feed promos): `@babelize/sdk/server` in the API, at runtime. Translations are cached in `api/translations.db`; the app database keeps one language and gets no new tables. User posts, names and bios are never translated.
+
+The app sends its UI language as `Accept-Language` (`app/src/api.ts`), so database content always matches the UI.
 
 ## What's in it
 
@@ -29,8 +34,11 @@ Requires Node 22.13+ (for `node:sqlite`) and Xcode with an iOS simulator.
 # API
 cd api
 npm install
-npm run seed      # creates api/data.db
-npm start         # http://localhost:4000
+cp .env.example .env   # set one key: your own LLM, or BABELIZE_API_KEY
+npm run seed           # creates api/data.db
+npm run backfill -- --dry-run   # what translating existing content costs
+npm run backfill       # translate it (re-run to resume after rate limits)
+npm start              # http://localhost:4000
 
 # App, in another terminal
 cd app
@@ -38,7 +46,7 @@ npm install
 npx expo start --ios
 ```
 
-The API logs each request with its `Accept-Language` header, so you can see which language the app asks for. Change the simulator's language in Settings › General › Language & Region.
+The API logs each request with the language asked for and the one served (`Accept-Language: fr → fr`). Editing a product in the app re-translates it in the background (`warmInBackground`). Change the simulator's language in Settings › General › Language & Region.
 
 On a real phone, set `EXPO_PUBLIC_API_URL` to your computer's LAN address (e.g. `http://192.168.1.4:4000`).
 
