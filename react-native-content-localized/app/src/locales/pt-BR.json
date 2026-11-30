@@ -1,0 +1,71 @@
+{
+  "_meta": {
+    "dir": "ltr",
+    "language": "pt-BR"
+  },
+  "app": {
+    "tabs": {
+      "feed": "Feed",
+      "settings": "Configurações",
+      "shop": "Loja",
+      "updates": "Atualizações"
+    }
+  },
+  "feed-screen": {
+    "feed": "Feed",
+    "liked": "Curtidas",
+    "likes": "♥ {itemLikes, plural, one {# curtida} many {# curtidas} other {# curtidas}}",
+    "noPostsYetBeThe": "Nenhuma publicação ainda. Seja o primeiro a compartilhar algo!",
+    "share": "Compartilhar",
+    "sharingIsNotAvailable": "O compartilhamento não está disponível nesta demonstração.",
+    "thisWouldOpenTheShop": "Isso abriria a loja.",
+    "whatTheCommunityIsBrewing": "O que a comunidade está preparando",
+    "youLikedThisPost": "Você curtiu esta publicação."
+  },
+  "settings-screen": {
+    "about": "Sobre",
+    "api": "API",
+    "cacheCleared": "Cache de tradução limpo",
+    "cacheClearedBody": "{count, plural, one {# tradução removida} many {# traduções removidas} other {# traduções removidas}}. Alterne o idioma para ver o conteúdo sendo traduzido novamente.",
+    "clearTranslationCache": "Limpar cache de tradução",
+    "couldNotClearCache": "Não foi possível limpar o cache",
+    "language": "Idioma",
+    "languageHint": "Idiomas sem traduções em cache são traduzidos em tempo real: observe o selo de velocidade em cada aba.",
+    "manageYourAccountAndPreferences": "Gerencie sua conta e preferências",
+    "preferences": "Preferências",
+    "pushNotifications": "Notificações push",
+    "settings": "Configurações",
+    "version": "Versão",
+    "weeklyNewsletter": "Boletim semanal"
+  },
+  "shop-screen": {
+    "addToCart": "Adicionar ao carrinho",
+    "addedToCart": "Adicionado ao carrinho",
+    "all": "Todos",
+    "backToShop": "‹ Voltar à loja",
+    "cancel": "Cancelar",
+    "couldNotSave": "Não foi possível salvar",
+    "description": "Descrição",
+    "editProduct": "Editar produto",
+    "editingSavesToTheDatabase": "As edições são salvas no banco de dados para que você possa testar o que acontece quando o conteúdo muda.",
+    "freshCoffeeAndGear": "Café fresco e equipamentos entregues na sua porta",
+    "nothingHereYet": "Ainda não há nada aqui.",
+    "productIsInYourCart": "{name} está no seu carrinho.",
+    "productName": "Nome do produto",
+    "saveChanges": "Salvar alterações",
+    "shop": "Loja"
+  },
+  "ui": {
+    "checkThatTheApiIs": "Verifique se a API está em execução e tente novamente.",
+    "couldntLoadThisPage": "Não foi possível carregar esta página",
+    "mathMs": "{Math} ms",
+    "speedBadge": "{locale} · traduzido em {translate} · carregado em {total}",
+    "tryAgain": "Tentar novamente",
+    "var0S": "{var0} s"
+  },
+  "updates-screen": {
+    "newsFromTheNorthwindTeam": "Novidades da equipe do Northwind",
+    "updates": "Atualizações",
+    "youreAllCaughtUp": "Você já viu tudo."
+  }
+}

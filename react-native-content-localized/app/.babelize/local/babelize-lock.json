@@ -1,145 +1,185 @@
 {
   "version": "1.0",
   "projectId": "local",
-  "updatedAt": "2026-11-30T18:01:34.505Z",
+  "updatedAt": "2026-11-30T18:59:01.810Z",
   "keys": {
     "feed-screen.likes": {
       "sourceHash": "c7e3fa87fa08034188bd0a4652d17dacfdd3509eafb386d3bd38ab10835567eb",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "♥ {itemLikes, plural, one {# j'aime} many {# j'aime} other {# j'aime}}",
         "es": "♥ {itemLikes, plural, one {# Me gusta} other {# Me gusta}}",
         "de": "♥ {itemLikes, plural, one {# „Gefällt mir“-Angabe} other {# „Gefällt mir“-Angaben}}",
         "ja": "♥ {itemLikes, plural, other {#件のいいね}}",
-        "hi": "♥ {itemLikes, plural, one {# लाइक} other {# लाइक}}"
+        "hi": "♥ {itemLikes, plural, one {# लाइक} other {# लाइक}}",
+        "it": "♥ {itemLikes, plural, one {# mi piace} many {# mi piace} other {# mi piace}}",
+        "pt-BR": "♥ {itemLikes, plural, one {# curtida} many {# curtidas} other {# curtidas}}",
+        "ko": "♥ {itemLikes, plural, other {#개 좋아요}}"
       },
       "metadata": {}
     },
     "feed-screen.share": {
       "sourceHash": "29887a5ff9846ccc23327565a07e17fa6dcaea6211f1898ae825f84ae38f4223",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Partager",
         "es": "Compartir",
         "de": "Teilen",
         "ja": "共有",
-        "hi": "शेयर करें"
+        "hi": "शेयर करें",
+        "it": "Condividi",
+        "pt-BR": "Compartilhar",
+        "ko": "공유"
       },
       "metadata": {}
     },
     "feed-screen.feed": {
       "sourceHash": "396c3cb18f811a18a0859bd18bf8094c9dedcbbe92651bbd3aa7a6e0e6e3aee8",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Fil d'actualité",
         "es": "Feed",
         "de": "Feed",
         "ja": "フィード",
-        "hi": "फ़ीड"
+        "hi": "फ़ीड",
+        "it": "Feed",
+        "pt-BR": "Feed",
+        "ko": "피드"
       },
       "metadata": {}
     },
     "feed-screen.noPostsYetBeThe": {
       "sourceHash": "e9e8a59124bbc0987a8db2b103db843a97d0234da202102becae24e27f76e270",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Aucune publication pour le moment. Soyez le premier à partager quelque chose !",
         "es": "Todavía no hay publicaciones. ¡Sé el primero en compartir algo!",
         "de": "Noch keine Beiträge. Teile als Erster etwas!",
         "ja": "投稿はまだありません。最初の投稿をシェアしましょう！",
-        "hi": "अभी तक कोई पोस्ट नहीं है। कुछ शेयर करने वाले पहले व्यक्ति बनें!"
+        "hi": "अभी तक कोई पोस्ट नहीं है। कुछ शेयर करने वाले पहले व्यक्ति बनें!",
+        "it": "Ancora nessun post. Sii il primo a condividere qualcosa!",
+        "pt-BR": "Nenhuma publicação ainda. Seja o primeiro a compartilhar algo!",
+        "ko": "게시물이 없습니다. 첫 번째 소식을 공유해 보세요!"
       },
       "metadata": {}
     },
     "settings-screen.settings": {
       "sourceHash": "74a883a037bc227f91891ab654a753d3a99f31ab06ae5b5d2b6e594a692b41f8",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Paramètres",
         "es": "Ajustes",
         "de": "Einstellungen",
         "ja": "設定",
-        "hi": "सेटिंग्स"
+        "hi": "सेटिंग्स",
+        "it": "Impostazioni",
+        "pt-BR": "Configurações",
+        "ko": "설정"
       },
       "metadata": {}
     },
     "settings-screen.preferences": {
       "sourceHash": "66962f72a08883733c35df6f82a049b929f9579f19c4bc083ac99bead602eab3",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Préférences",
         "es": "Preferencias",
         "de": "Präferenzen",
         "ja": "環境設定",
-        "hi": "प्राथमिकताएं"
+        "hi": "प्राथमिकताएं",
+        "it": "Preferenze",
+        "pt-BR": "Preferências",
+        "ko": "환경설정"
       },
       "metadata": {}
     },
     "settings-screen.pushNotifications": {
       "sourceHash": "a1fa4443fe4abe63d6a29c433e4e8f23604c6bda89d6cec04bc261b5021f74e4",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Notifications push",
         "es": "Notificaciones push",
         "de": "Push-Benachrichtigungen",
         "ja": "プッシュ通知",
-        "hi": "पुश नोटिफिकेशन"
+        "hi": "पुश नोटिफिकेशन",
+        "it": "Notifiche push",
+        "pt-BR": "Notificações push",
+        "ko": "푸시 알림"
       },
       "metadata": {}
     },
     "settings-screen.weeklyNewsletter": {
       "sourceHash": "d4f38dc5239812e17d8c1a1ad73ef1ab2e50d9625322eedf6629dc208a1f1c96",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Lettre d'information hebdomadaire",
         "es": "Boletín semanal",
         "de": "Wöchentlicher Newsletter",
         "ja": "週刊ニュースレター",
-        "hi": "साัปताहिक न्यूज़लेटर"
+        "hi": "साัปताहिक न्यूज़लेटर",
+        "it": "Newsletter settimanale",
+        "pt-BR": "Boletim semanal",
+        "ko": "주간 뉴스레터"
       },
       "metadata": {}
     },
     "settings-screen.language": {
       "sourceHash": "a4fe65264ef7dbb38d104b1e81eb3350f3142f3d16f32bdec39b1d9b42c1b8d1",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Langue",
         "es": "Idioma",
         "de": "Sprache",
         "ja": "言語",
-        "hi": "भाषा"
+        "hi": "भाषा",
+        "it": "Lingua",
+        "pt-BR": "Idioma",
+        "ko": "언어"
       },
       "metadata": {}
     },
     "settings-screen.about": {
       "sourceHash": "4efca0d10c5feb8e9b35eb1d994f2905bb71714e6a271f511d713b539ea5faa1",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "À propos",
         "es": "Acerca de",
         "de": "Über",
         "ja": "情報",
-        "hi": "के बारे में"
+        "hi": "के बारे में",
+        "it": "Informazioni",
+        "pt-BR": "Sobre",
+        "ko": "정보"
       },
       "metadata": {}
     },
     "settings-screen.version": {
       "sourceHash": "dd167905de0defcaf72de673ee44c07431770d129ccffab286bd2edfdaf62396",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "es": "Versión",
         "ja": "バージョン",
-        "hi": "संस्करण"
+        "hi": "संस्करण",
+        "fr": "Version",
+        "de": "Version",
+        "it": "Versione",
+        "pt-BR": "Versão",
+        "ko": "버전"
       },
       "metadata": {}
     },
     "settings-screen.api": {
       "sourceHash": "c8e5998f6a3955c21d858936fe05c69621724d7f825c6e17793002a0fa798bf9",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "API",
         "es": "API",
-        "de": "API"
+        "de": "API",
+        "ja": "API",
+        "hi": "API",
+        "it": "API",
+        "pt-BR": "API",
+        "ko": "API"
       },
       "metadata": {}
     },
@@ -157,371 +197,466 @@
     },
     "shop-screen.couldNotSave": {
       "sourceHash": "16efcd21d74fc1d209855cf3bc9a19da1839f4d3f720689586dffbd128477f25",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Enregistrement impossible",
         "es": "No se pudo guardar",
         "de": "Speichern fehlgeschlagen",
         "ja": "保存できませんでした",
-        "hi": "सहेजा नहीं जा सका"
+        "hi": "सहेजा नहीं जा सका",
+        "it": "Impossibile salvare",
+        "pt-BR": "Não foi possível salvar",
+        "ko": "저장할 수 없습니다"
       },
       "metadata": {}
     },
     "shop-screen.backToShop": {
       "sourceHash": "71a41c89a034c6610817f51ca2580102dc47a2efeb6577ba23f9403f73b432ca",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "‹ Retour à la boutique",
         "es": "‹ Volver a la tienda",
         "de": "‹ Zurück zum Shop",
         "ja": "‹ ショップに戻る",
-        "hi": "‹ दुकान पर वापस जाएं"
+        "hi": "‹ दुकान पर वापस जाएं",
+        "it": "‹ Torna al negozio",
+        "pt-BR": "‹ Voltar à loja",
+        "ko": "‹ 상점으로 돌아가기"
       },
       "metadata": {}
     },
     "shop-screen.productName": {
       "sourceHash": "bfa93eb4d4fef9df9cb3bf27e0950171c210d73b8c710a435a5893c5d4f23e13",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Nom du produit",
         "es": "Nombre del producto",
         "de": "Produktname",
         "ja": "商品名",
-        "hi": "उत्पाद का नाम"
+        "hi": "उत्पाद का नाम",
+        "it": "Nome prodotto",
+        "pt-BR": "Nome do produto",
+        "ko": "상품명"
       },
       "metadata": {}
     },
     "shop-screen.description": {
       "sourceHash": "526e0087cc3f254d9f86f6c7d8e23d954c4dfda2b312efc29194ae8a860106ba",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "es": "Descripción",
         "de": "Beschreibung",
         "ja": "説明",
-        "hi": "विवरण"
+        "hi": "विवरण",
+        "fr": "Description",
+        "it": "Descrizione",
+        "pt-BR": "Descrição",
+        "ko": "설명"
       },
       "metadata": {}
     },
     "shop-screen.saveChanges": {
       "sourceHash": "dd0ae7a5cbcf233968657563dce34639e681861e2df6d3f845c08d49981c0999",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Enregistrer les modifications",
         "es": "Guardar cambios",
         "de": "Änderungen speichern",
         "ja": "変更を保存",
-        "hi": "परिवर्तन सहेजें"
+        "hi": "परिवर्तन सहेजें",
+        "it": "Salva modifiche",
+        "pt-BR": "Salvar alterações",
+        "ko": "변경사항 저장"
       },
       "metadata": {}
     },
     "shop-screen.cancel": {
       "sourceHash": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Annuler",
         "es": "Cancelar",
         "de": "Abbrechen",
         "ja": "キャンセル",
-        "hi": "रद्द करें"
+        "hi": "रद्द करें",
+        "it": "Annulla",
+        "pt-BR": "Cancelar",
+        "ko": "취소"
       },
       "metadata": {}
     },
     "shop-screen.addToCart": {
       "sourceHash": "0e9408353c729c32f0526ff76154d8ba7111e88d81d11ca46458feb04e83350f",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Ajouter au panier",
         "es": "Añadir al carrito",
         "de": "In den Warenkorb",
         "ja": "カートに追加",
-        "hi": "कार्ट में जोड़ें"
+        "hi": "कार्ट में जोड़ें",
+        "it": "Aggiungi al carrello",
+        "pt-BR": "Adicionar ao carrinho",
+        "ko": "장바구니 담기"
       },
       "metadata": {}
     },
     "shop-screen.editProduct": {
       "sourceHash": "42b34c0a0cb046cce4bf43d58ab22939c4f44e469d517997e4710f23e2df747f",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Modifier le produit",
         "es": "Editar producto",
         "de": "Produkt bearbeiten",
         "ja": "商品を編集",
-        "hi": "उत्पाद संपादित करें"
+        "hi": "उत्पाद संपादित करें",
+        "it": "Modifica prodotto",
+        "pt-BR": "Editar produto",
+        "ko": "상품 편집"
       },
       "metadata": {}
     },
     "shop-screen.editingSavesToTheDatabase": {
       "sourceHash": "5d09be6a8c7feb49f215585ed157af48f0be2cf380804998ee621b47733a1369",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Les modifications sont enregistrées dans la base de données, ce qui vous permet de tester le comportement en cas de changement de contenu.",
         "es": "Los cambios se guardan en la base de datos, por lo que puedes probar qué ocurre al modificar el contenido.",
         "de": "Änderungen werden in der Datenbank gespeichert, sodass du testen kannst, was bei Inhaltsänderungen passiert.",
         "ja": "編集内容はデータベースに保存されるため、コンテンツ変更時の動作をテストできます。",
-        "hi": "संपादन डेटाबेस में सहेजता है, जिससे आप यह परीक्षण कर सकते हैं कि सामग्री बदलने पर क्या होता है।"
+        "hi": "संपादन डेटाबेस में सहेजता है, जिससे आप यह परीक्षण कर सकते हैं कि सामग्री बदलने पर क्या होता है।",
+        "it": "Le modifiche vengono salvate nel database, così puoi testare cosa succede quando il contenuto cambia.",
+        "pt-BR": "As edições são salvas no banco de dados para que você possa testar o que acontece quando o conteúdo muda.",
+        "ko": "편집 내용은 데이터베이스에 저장되므로 콘텐츠가 변경될 때 어떤 일이 발생하는지 테스트할 수 있습니다."
       },
       "metadata": {}
     },
     "shop-screen.shop": {
       "sourceHash": "d00aae6b7fbf77a4566d8df36805d7ae973894da9f533ec96516b31e028b71eb",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Boutique",
         "es": "Tienda",
         "de": "Shop",
         "ja": "ショップ",
-        "hi": "दुकान"
+        "hi": "दुकान",
+        "it": "Negozio",
+        "pt-BR": "Loja",
+        "ko": "상점"
       },
       "metadata": {}
     },
     "shop-screen.all": {
       "sourceHash": "a52ace420f2175d08b1577a1bea5445e36801229c074ef9ed6c55a73401fd9c2",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Tout",
         "es": "Todos",
         "de": "Alle",
         "ja": "すべて",
-        "hi": "सभी"
+        "hi": "सभी",
+        "it": "Tutti",
+        "pt-BR": "Todos",
+        "ko": "전체"
       },
       "metadata": {}
     },
     "shop-screen.nothingHereYet": {
       "sourceHash": "2de5247a982a1cd69ea503d6cdda6038bc4f2b8b931f14ac94142a2eef9f102c",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Rien pour le moment.",
         "es": "Aún no hay nada aquí.",
         "de": "Hier gibt es noch nichts.",
         "ja": "まだ何もありません。",
-        "hi": "यहाँ अभी कुछ नहीं है।"
+        "hi": "यहाँ अभी कुछ नहीं है।",
+        "it": "Non c'è ancora nulla qui.",
+        "pt-BR": "Ainda não há nada aqui.",
+        "ko": "아직 아무것도 없습니다."
       },
       "metadata": {}
     },
     "updates-screen.updates": {
       "sourceHash": "22e2bada8f1c65cd83f4ba976f0027c5dd7cb81d5d2199cd1b0130792841eef4",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Mises à jour",
         "es": "Actualizaciones",
         "de": "Aktualisierungen",
         "ja": "アップデート",
-        "hi": "अपडेट"
+        "hi": "अपडेट",
+        "it": "Aggiornamenti",
+        "pt-BR": "Atualizações",
+        "ko": "업데이트"
       },
       "metadata": {}
     },
     "updates-screen.youreAllCaughtUp": {
       "sourceHash": "aebca55641976f4b8900fb92eae1e81e1fc683bd64a1647ad030ebe709213fdf",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Vous êtes à jour.",
         "es": "Estás al día.",
         "de": "Du bist auf dem neuesten Stand.",
         "ja": "最新の状態です。",
-        "hi": "आप सभी अपडेट देख चुके हैं।"
+        "hi": "आप सभी अपडेट देख चुके हैं।",
+        "it": "Hai letto tutti gli aggiornamenti.",
+        "pt-BR": "Você já viu tudo.",
+        "ko": "모든 소식을 확인했습니다."
       },
       "metadata": {}
     },
     "ui.couldntLoadThisPage": {
       "sourceHash": "63ef97154600017b6e3faa964efc667abed0a30029c6c1fec0518b6b86a32bc7",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Impossible de charger cette page",
         "es": "No se ha podido cargar esta página",
         "de": "Diese Seite konnte nicht geladen werden",
         "ja": "このページを読み込めませんでした",
-        "hi": "यह पृष्ठ लोड नहीं हो सका"
+        "hi": "यह पृष्ठ लोड नहीं हो सका",
+        "it": "Impossibile caricare questa pagina",
+        "pt-BR": "Não foi possível carregar esta página",
+        "ko": "이 페이지를 로드할 수 없습니다."
       },
       "metadata": {}
     },
     "ui.checkThatTheApiIs": {
       "sourceHash": "05ce288938c42dc4e347bb311589f3525030e742c1e352570d245571732b8c27",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Vérifiez que l'API est en cours d'exécution, puis réessayez.",
         "es": "Comprueba que la API esté en ejecución e inténtalo de nuevo.",
         "de": "Überprüfe, ob die API läuft, und versuche es dann noch einmal.",
         "ja": "APIが実行されていることを確認してから、もう一度お試しください。",
-        "hi": "जाँच करें कि API चल रहा है या नहीं, फिर पुनः प्रयास करें।"
+        "hi": "जाँच करें कि API चल रहा है या नहीं, फिर पुनः प्रयास करें।",
+        "it": "Verifica che l'API sia in esecuzione, quindi riprova.",
+        "pt-BR": "Verifique se a API está em execução e tente novamente.",
+        "ko": "API가 실행 중인지 확인한 후 다시 시도하세요."
       },
       "metadata": {}
     },
     "ui.tryAgain": {
       "sourceHash": "d8b8392e2c542950ca64867168e4ef87d4ad606882d5898f826b51c6d553988f",
-      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Réessayer",
         "es": "Reintentar",
         "de": "Erneut versuchen",
         "ja": "もう一度試す",
-        "hi": "पुनः प्रयास करें"
+        "hi": "पुनः प्रयास करें",
+        "it": "Riprova",
+        "pt-BR": "Tentar novamente",
+        "ko": "다시 시도"
       },
       "metadata": {}
     },
     "app.tabs.feed": {
       "sourceHash": "396c3cb18f811a18a0859bd18bf8094c9dedcbbe92651bbd3aa7a6e0e6e3aee8",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Fil",
         "es": "Feed",
         "de": "Feed",
         "ja": "フィード",
-        "hi": "फ़ीड"
+        "hi": "फ़ीड",
+        "it": "Feed",
+        "pt-BR": "Feed",
+        "ko": "피드"
       },
       "metadata": {}
     },
     "app.tabs.settings": {
       "sourceHash": "74a883a037bc227f91891ab654a753d3a99f31ab06ae5b5d2b6e594a692b41f8",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Paramètres",
         "es": "Configuración",
         "de": "Einstellungen",
         "ja": "設定",
-        "hi": "सेटिंग्स"
+        "hi": "सेटिंग्स",
+        "it": "Impostazioni",
+        "pt-BR": "Configurações",
+        "ko": "설정"
       },
       "metadata": {}
     },
     "app.tabs.shop": {
       "sourceHash": "d00aae6b7fbf77a4566d8df36805d7ae973894da9f533ec96516b31e028b71eb",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Boutique",
         "es": "Tienda",
         "de": "Shop",
         "ja": "ショップ",
-        "hi": "दुकान"
+        "hi": "दुकान",
+        "it": "Negozio",
+        "pt-BR": "Loja",
+        "ko": "상점"
       },
       "metadata": {}
     },
     "app.tabs.updates": {
       "sourceHash": "22e2bada8f1c65cd83f4ba976f0027c5dd7cb81d5d2199cd1b0130792841eef4",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Mises à jour",
         "es": "Actualizaciones",
         "ja": "アップデート",
-        "hi": "अपडेट"
+        "hi": "अपडेट",
+        "de": "Updates",
+        "it": "Aggiornamenti",
+        "pt-BR": "Atualizações",
+        "ko": "업데이트"
       },
       "metadata": {}
     },
     "feed-screen.liked": {
       "sourceHash": "33cc9fde1cc293be2c1508eb6933a394f0607c7523139aa12a86d727937d46d8",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Aimé",
         "es": "Te gusta",
         "de": "Mit „Gefällt mir“ markiert",
         "ja": "いいね済み",
-        "hi": "पसंद किया गया"
+        "hi": "पसंद किया गया",
+        "it": "Mic Piace",
+        "pt-BR": "Curtidas",
+        "ko": "좋아요 표시함"
       },
       "metadata": {}
     },
     "feed-screen.sharingIsNotAvailable": {
       "sourceHash": "9148adf32f1e57ec9b48e03f92caf5dcf10f30767f413c17774fcc632cccf1a7",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Le partage n'est pas disponible dans cette démo.",
         "es": "La función de compartir no está disponible en esta demo.",
         "de": "Teilen ist in dieser Demo nicht verfügbar.",
         "ja": "このデモでは共有機能を利用できません。",
-        "hi": "इस डेमो में शेयर करना उपलब्ध नहीं है।"
+        "hi": "इस डेमो में शेयर करना उपलब्ध नहीं है।",
+        "it": "La condivisione non è disponibile in questa demo.",
+        "pt-BR": "O compartilhamento não está disponível nesta demonstração.",
+        "ko": "이 데모에서는 공유 기능을 사용할 수 없습니다."
       },
       "metadata": {}
     },
     "feed-screen.thisWouldOpenTheShop": {
       "sourceHash": "99b3955b8f038930f4b06370642115144fc0dabe2747b76c4438776fd9839b19",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Cela ouvrirait la boutique.",
         "es": "Esto abriría la tienda.",
         "de": "Dies würde den Shop öffnen.",
         "ja": "ここではショップが開きます。",
-        "hi": "इससे दुकान खुल जाती।"
+        "hi": "इससे दुकान खुल जाती।",
+        "it": "Questo aprirebbe il negozio.",
+        "pt-BR": "Isso abriria a loja.",
+        "ko": "상점이 열리는 위치입니다."
       },
       "metadata": {}
     },
     "feed-screen.whatTheCommunityIsBrewing": {
       "sourceHash": "1721adb65ceee4f1cab1d08c94f3403bebdcaea08afba23263cea295d8a539ad",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Les créations de la communauté",
         "es": "Lo que la comunidad está preparando",
         "de": "Was die Community gerade zubereitet",
         "ja": "コミュニティの最新情報",
-        "hi": "समुदाय क्या बना रहा है"
+        "hi": "समुदाय क्या बना रहा है",
+        "it": "Cosa sta preparando la community",
+        "pt-BR": "O que a comunidade está preparando",
+        "ko": "커뮤니티의 최신 소식"
       },
       "metadata": {}
     },
     "feed-screen.youLikedThisPost": {
       "sourceHash": "ab89b77b6d5f80bf1698cc763c841198a2a7c2a5ca6c23b7ab03b54de1cf8898",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Vous avez aimé cette publication.",
         "es": "Te gusta esta publicación.",
         "de": "Dir gefällt dieser Beitrag.",
         "ja": "この投稿にいいねしました。",
-        "hi": "आपने इस पोस्ट को पसंद किया।"
+        "hi": "आपने इस पोस्ट को पसंद किया।",
+        "it": "Hai messo mi piace a questo post.",
+        "pt-BR": "Você curtiu esta publicação.",
+        "ko": "이 게시물을 좋아합니다."
       },
       "metadata": {}
     },
     "settings-screen.manageYourAccountAndPreferences": {
       "sourceHash": "fb57a4d07b85b610acea91b26a63b244a3c043854284301bb349bae65a8d4850",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Gérez votre compte et vos préférences",
         "es": "Administra tu cuenta y preferencias",
         "de": "Verwalte dein Konto und deine Einstellungen",
         "ja": "アカウントと環境設定の管理",
-        "hi": "अपना खाता और प्राथमिकताएँ प्रबंधित करें"
+        "hi": "अपना खाता और प्राथमिकताएँ प्रबंधित करें",
+        "it": "Gestisci il tuo account e le preferenze",
+        "pt-BR": "Gerencie sua conta e preferências",
+        "ko": "계정 및 환경설정 관리"
       },
       "metadata": {}
     },
     "shop-screen.addedToCart": {
       "sourceHash": "1b03d087daa8efe32a35293572c4e18297e49bf82d6c92714b49d540451d8abf",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Ajouté au panier",
         "es": "Añadido al carrito",
         "de": "Zum Warenkorb hinzugefügt",
         "ja": "カートに追加しました",
-        "hi": "कार्ट में जोड़ा गया"
+        "hi": "कार्ट में जोड़ा गया",
+        "it": "Aggiunto al carrello",
+        "pt-BR": "Adicionado ao carrinho",
+        "ko": "장바구니에 담겼습니다"
       },
       "metadata": {}
     },
     "shop-screen.freshCoffeeAndGear": {
       "sourceHash": "bed9663afb335e9276db836dd089b3361bc5623301c8922be944820596282180",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Café frais et équipement, livrés chez vous",
         "es": "Café fresco y equipamiento, directo a tu puerta",
         "de": "Frischer Kaffee und Zubehör, direkt zu dir nach Hause geliefert",
         "ja": "厳選されたコーヒーとギアをご自宅にお届け",
-        "hi": "ताज़ा कॉफ़ी और गियर, सीधे आपके दरवाज़े पर"
+        "hi": "ताज़ा कॉफ़ी और गियर, सीधे आपके दरवाज़े पर",
+        "it": "Caffè fresco e attrezzatura, spediti a casa tua",
+        "pt-BR": "Café fresco e equipamentos entregues na sua porta",
+        "ko": "신선한 커피와 장비를 집 앞까지 배송해 드립니다"
       },
       "metadata": {}
     },
     "shop-screen.productIsInYourCart": {
       "sourceHash": "929d657095d4bf5b1dc3db96ae031788d8b8e826ae64ab9ba3689b3889560b82",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "{name} est dans votre panier.",
         "es": "{name} está en tu carrito.",
         "de": "{name} befindet sich in deinem Warenkorb.",
         "ja": "{name}がカートに入っています。",
-        "hi": "{name} आपके कार्ट में है।"
+        "hi": "{name} आपके कार्ट में है।",
+        "it": "{name} è nel tuo carrello.",
+        "pt-BR": "{name} está no seu carrinho.",
+        "ko": "{name}이(가) 장바구니에 담겼습니다."
       },
       "metadata": {}
     },
     "updates-screen.newsFromTheNorthwindTeam": {
       "sourceHash": "a7da6bbb13973c46e440ae87638a7695f99e2af3b84edd2ea325ac44bfc67df3",
-      "translatedAt": "2026-11-30T18:01:34.502Z",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
       "languages": {
         "fr": "Actualités de l'équipe Northwind",
         "es": "Noticias del equipo de Northwind",
         "de": "Neuigkeiten vom Northwind-Team",
-        "ja": "Northwindチームからのニュース",
-        "hi": "Northwind टीम की ओर से समाचार"
+        "ja": "Northwind チームからのニュース",
+        "hi": "Northwind टीम की ओर से समाचार",
+        "it": "Notizie dal team di Northwind",
+        "pt-BR": "Novidades da equipe do Northwind",
+        "ko": "Northwind 팀의 소식"
       },
       "metadata": {
         "fr": {
@@ -538,8 +673,137 @@
         },
         "hi": {
           "glossaryHash": "3078624a4389d702"
+        },
+        "it": {
+          "glossaryHash": "3078624a4389d702"
+        },
+        "pt-BR": {
+          "glossaryHash": "3078624a4389d702"
+        },
+        "ko": {
+          "glossaryHash": "3078624a4389d702"
         }
       }
+    },
+    "settings-screen.cacheCleared": {
+      "sourceHash": "cf983f1928375043818e0389f4fcf9d8e80c4c4ea8660f184e5985619a3bd2dc",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
+      "languages": {
+        "fr": "Cache de traduction vidé",
+        "es": "Caché de traducción borrada",
+        "de": "Übersetzungscache geleert",
+        "ja": "翻訳キャッシュをクリアしました",
+        "hi": "अनुवाद कैश साफ़ कर दिया गया है",
+        "it": "Cache delle traduzioni svuotata",
+        "pt-BR": "Cache de tradução limpo",
+        "ko": "번역 캐시가 지워졌습니다"
+      },
+      "metadata": {}
+    },
+    "settings-screen.cacheClearedBody": {
+      "sourceHash": "51a57cf46928349c0df20d72563bfbe13ab51c0a95b6136a07f3a63b93ceffff",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
+      "languages": {
+        "fr": "{count, plural, one {# traduction supprimée} many {# traductions supprimées} other {# traductions supprimées}}. Changez de langue pour voir le contenu se retraduire.",
+        "es": "{count, plural, one {# traducción eliminada} many {# traducciones eliminadas} other {# traducciones eliminadas}}. Cambia de idioma para ver cómo se traduce el contenido de nuevo.",
+        "de": "{count, plural, one {# Übersetzung} other {# Übersetzungen}} entfernt. Wechseln Sie die Sprache, um zu sehen, wie Inhalte erneut übersetzt werden.",
+        "ja": "{count, plural, other {# 件の翻訳}}を削除しました。言語を切り替えて、コンテンツが再び翻訳される様子をご確認ください。",
+        "hi": "{count, plural, one {# अनुवाद} other {# अनुवाद}} हटाए गए। सामग्री का दोबारा अनुवाद देखने के लिए भाषा बदलें।",
+        "it": "{count, plural, one {# traduzione rimossa} many {# traduzioni rimosse} other {# traduzioni rimosse}}. Cambia lingua per vedere nuovamente i contenuti tradotti.",
+        "pt-BR": "{count, plural, one {# tradução removida} many {# traduções removidas} other {# traduções removidas}}. Alterne o idioma para ver o conteúdo sendo traduzido novamente.",
+        "ko": "{count, plural, other {#개의 번역이}} 삭제되었습니다. 언어를 전환하여 콘텐츠가 다시 번역되는 것을 확인하세요."
+      },
+      "metadata": {}
+    },
+    "settings-screen.clearTranslationCache": {
+      "sourceHash": "f03e3b02572362f475348b051a707da7c95cca65724d045884c9e311639c6b33",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
+      "languages": {
+        "fr": "Vider le cache de traduction",
+        "es": "Borrar caché de traducción",
+        "de": "Übersetzungscache leeren",
+        "ja": "翻訳キャッシュをクリア",
+        "hi": "अनुवाद कैश साफ़ करें",
+        "it": "Svuota cache delle traduzioni",
+        "pt-BR": "Limpar cache de tradução",
+        "ko": "번역 캐시 지우기"
+      },
+      "metadata": {}
+    },
+    "settings-screen.couldNotClearCache": {
+      "sourceHash": "2a4b31f0568d8fbd596ea3f4e2ba426a27cfeadb8e78a649329d96adef8a6c01",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
+      "languages": {
+        "fr": "Impossible de vider le cache",
+        "es": "No se pudo borrar la caché",
+        "de": "Cache konnte nicht geleert werden",
+        "ja": "キャッシュをクリアできませんでした",
+        "hi": "कैश साफ़ नहीं किया जा सका",
+        "it": "Impossibile svuotare la cache",
+        "pt-BR": "Não foi possível limpar o cache",
+        "ko": "캐시를 지울 수 없습니다"
+      },
+      "metadata": {}
+    },
+    "settings-screen.languageHint": {
+      "sourceHash": "a75e66eca5b7230f8741d76a36df00654664a4869834fd0eb6077d8fb305e221",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
+      "languages": {
+        "fr": "Les langues sans cache sont traduites en direct : observez le badge de vitesse sur chaque onglet.",
+        "es": "Los idiomas sin traducciones en caché se traducen en tiempo real: observa la insignia de velocidad en cada pestaña.",
+        "de": "Sprachen ohne zwischengespeicherte Übersetzungen werden live übersetzt: Achten Sie auf das Geschwindigkeits-Badge auf jedem Tab.",
+        "ja": "キャッシュされた翻訳がない言語はライブで翻訳されます。各タブの速度バッジをご確認ください。",
+        "hi": "जिन भाषाओं के लिए कैश में अनुवाद नहीं हैं, उनका अनुवाद लाइव किया जाता है: हर टैब पर स्पीड बैडज देखें।",
+        "it": "Le lingue senza traduzioni in cache vengono tradotte in tempo reale: guarda l'indicatore della velocità su ogni scheda.",
+        "pt-BR": "Idiomas sem traduções em cache são traduzidos em tempo real: observe o selo de velocidade em cada aba.",
+        "ko": "캐시된 번역이 없는 언어는 실시간으로 번역됩니다. 각 탭의 속도 배지를 확인하세요."
+      },
+      "metadata": {}
+    },
+    "ui.speedBadge": {
+      "sourceHash": "cdbaf7184ae73137fc3aa6ce114cfb29c1405aa500593afd9665d3f3864e3d95",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
+      "languages": {
+        "fr": "{locale} · traduit en {translate} · chargé en {total}",
+        "es": "{locale} · traducido en {translate} · cargado en {total}",
+        "de": "{locale} · übersetzt in {translate} · geladen in {total}",
+        "ja": "{locale} · 翻訳時間: {translate} · 読み込み時間: {total}",
+        "hi": "{locale} · {translate} में अनुवादित · {total} में लोड हुआ",
+        "it": "{locale} · tradotto in {translate} · caricato in {total}",
+        "pt-BR": "{locale} · traduzido em {translate} · carregado em {total}",
+        "ko": "{locale} · 번역: {translate} · 로드: {total}"
+      },
+      "metadata": {}
+    },
+    "ui.var0S": {
+      "sourceHash": "50dec41fdfc1369d15b777de979cc0bc6490e36cc29c3d92bdca81fa82a06c21",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
+      "languages": {
+        "fr": "{var0} s",
+        "es": "{var0} s",
+        "de": "{var0} s",
+        "ja": "{var0} 秒",
+        "hi": "{var0} से",
+        "it": "{var0} s",
+        "pt-BR": "{var0} s",
+        "ko": "{var0}초"
+      },
+      "metadata": {}
+    },
+    "ui.mathMs": {
+      "sourceHash": "c5727ada3d23ee4c6be318ca2e5efe113c4b47ff57c379d27f21ed8443c21e8c",
+      "translatedAt": "2026-11-30T18:59:01.804Z",
+      "languages": {
+        "fr": "{Math} ms",
+        "es": "{Math} ms",
+        "de": "{Math} ms",
+        "ja": "{Math} ミリ秒",
+        "hi": "{Math} मिसे",
+        "it": "{Math} ms",
+        "pt-BR": "{Math} ms",
+        "ko": "{Math}ms"
+      },
+      "metadata": {}
     }
   }
 }

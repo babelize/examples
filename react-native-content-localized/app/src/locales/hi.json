@@ -24,7 +24,13 @@
   },
   "settings-screen": {
     "about": "के बारे में",
+    "api": "API",
+    "cacheCleared": "अनुवाद कैश साफ़ कर दिया गया है",
+    "cacheClearedBody": "{count, plural, one {# अनुवाद} other {# अनुवाद}} हटाए गए। सामग्री का दोबारा अनुवाद देखने के लिए भाषा बदलें।",
+    "clearTranslationCache": "अनुवाद कैश साफ़ करें",
+    "couldNotClearCache": "कैश साफ़ नहीं किया जा सका",
     "language": "भाषा",
+    "languageHint": "जिन भाषाओं के लिए कैश में अनुवाद नहीं हैं, उनका अनुवाद लाइव किया जाता है: हर टैब पर स्पीड बैडज देखें।",
     "manageYourAccountAndPreferences": "अपना खाता और प्राथमिकताएँ प्रबंधित करें",
     "preferences": "प्राथमिकताएं",
     "pushNotifications": "पुश नोटिफिकेशन",
@@ -52,7 +58,10 @@
   "ui": {
     "checkThatTheApiIs": "जाँच करें कि API चल रहा है या नहीं, फिर पुनः प्रयास करें।",
     "couldntLoadThisPage": "यह पृष्ठ लोड नहीं हो सका",
-    "tryAgain": "पुनः प्रयास करें"
+    "mathMs": "{Math} मिसे",
+    "speedBadge": "{locale} · {translate} में अनुवादित · {total} में लोड हुआ",
+    "tryAgain": "पुनः प्रयास करें",
+    "var0S": "{var0} से"
   },
   "updates-screen": {
     "newsFromTheNorthwindTeam": "Northwind टीम की ओर से समाचार",

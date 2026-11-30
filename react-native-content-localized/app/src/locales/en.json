@@ -58,8 +58,10 @@
   "ui": {
     "checkThatTheApiIs": "Check that the API is running, then try again.",
     "couldntLoadThisPage": "Couldn't load this page",
+    "mathMs": "{Math} ms",
     "speedBadge": "{locale} · translated in {translate} · loaded in {total}",
-    "tryAgain": "Try again"
+    "tryAgain": "Try again",
+    "var0S": "{var0} s"
   },
   "updates-screen": {
     "newsFromTheNorthwindTeam": "News from the Northwind team",

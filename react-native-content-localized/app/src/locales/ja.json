@@ -24,7 +24,13 @@
   },
   "settings-screen": {
     "about": "情報",
+    "api": "API",
+    "cacheCleared": "翻訳キャッシュをクリアしました",
+    "cacheClearedBody": "{count, plural, other {# 件の翻訳}}を削除しました。言語を切り替えて、コンテンツが再び翻訳される様子をご確認ください。",
+    "clearTranslationCache": "翻訳キャッシュをクリア",
+    "couldNotClearCache": "キャッシュをクリアできませんでした",
     "language": "言語",
+    "languageHint": "キャッシュされた翻訳がない言語はライブで翻訳されます。各タブの速度バッジをご確認ください。",
     "manageYourAccountAndPreferences": "アカウントと環境設定の管理",
     "preferences": "環境設定",
     "pushNotifications": "プッシュ通知",
@@ -52,10 +58,13 @@
   "ui": {
     "checkThatTheApiIs": "APIが実行されていることを確認してから、もう一度お試しください。",
     "couldntLoadThisPage": "このページを読み込めませんでした",
-    "tryAgain": "もう一度試す"
+    "mathMs": "{Math} ミリ秒",
+    "speedBadge": "{locale} · 翻訳時間: {translate} · 読み込み時間: {total}",
+    "tryAgain": "もう一度試す",
+    "var0S": "{var0} 秒"
   },
   "updates-screen": {
-    "newsFromTheNorthwindTeam": "Northwindチームからのニュース",
+    "newsFromTheNorthwindTeam": "Northwind チームからのニュース",
     "updates": "アップデート",
     "youreAllCaughtUp": "最新の状態です。"
   }

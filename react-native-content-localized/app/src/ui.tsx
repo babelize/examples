@@ -47,7 +47,7 @@ export function SpeedBadge({ timing }: { timing?: LoadTiming }) {
   const { t } = useTranslation();
   if (!timing) return null;
   const slow = timing.translateMs > 100;
-  const ms = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(1)} s` : `${Math.round(n)} ms`);
+  const ms = (n: number) => (n >= 1000 ? t("ui.var0S", { var0: (n / 1000).toFixed(1) }) : t("ui.mathMs", { Math: Math.round(n) }));
   return (
     <View style={[styles.speed, slow && styles.speedSlow]}>
       <Text style={[styles.speedText, slow && styles.speedTextSlow]}>
