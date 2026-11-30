@@ -1,7 +1,7 @@
 import express from 'express';
 import { randomUUID } from 'node:crypto';
 import { db, createSchema } from './db.js';
-import { content, FIELDS } from './content.js';
+import { cache, content, FIELDS } from './content.js';
 
 createSchema();
 
@@ -13,6 +13,21 @@ app.use((req, _res, next) => {
   console.log(`${req.method} ${req.url}  Accept-Language: ${req.get('accept-language') ?? '-'} → ${content.resolveLocale(req)}`);
   next();
 });
+
+/**
+ * content.translate(), timed: the response says which language it is in and how
+ * long translating took (X-Translate-Ms: ~1 ms from the cache, seconds when the
+ * model had to translate), so the app can show it.
+ */
+async function translated(req, res, data, fields) {
+  const started = performance.now();
+  const out = await content.translate(data, req, { fields });
+  const ms = performance.now() - started;
+  res.set('X-Content-Locale', content.resolveLocale(req));
+  res.set('X-Translate-Ms', ms.toFixed(1));
+  res.set('Access-Control-Expose-Headers', 'X-Content-Locale, X-Translate-Ms');
+  return out;
+}
 
 const product = (row) => row && ({
   id: row.id,
@@ -27,20 +42,20 @@ const product = (row) => row && ({
 
 app.get('/categories', async (req, res) => {
   const rows = db.prepare('SELECT id, name, description FROM categories ORDER BY rowid').all();
-  res.json(await content.translate(rows, req, { fields: FIELDS.category }));
+  res.json(await translated(req, res, rows, FIELDS.category));
 });
 
 app.get('/products', async (req, res) => {
   const rows = req.query.category
     ? db.prepare('SELECT * FROM products WHERE category_id = ? ORDER BY rowid').all(String(req.query.category))
     : db.prepare('SELECT * FROM products ORDER BY rowid').all();
-  res.json(await content.translate(rows.map(product), req, { fields: FIELDS.product }));
+  res.json(await translated(req, res, rows.map(product), FIELDS.product));
 });
 
 app.get('/products/:id', async (req, res) => {
   const row = db.prepare('SELECT * FROM products WHERE id = ?').get(req.params.id);
   if (!row) return res.status(404).json({ error: 'not_found' });
-  res.json(await content.translate(product(row), req, { fields: FIELDS.product }));
+  res.json(await translated(req, res, product(row), FIELDS.product));
 });
 
 app.post('/products', (req, res) => {
@@ -80,14 +95,19 @@ app.get('/feed', async (req, res) => {
   }));
   // Only promos are translated. Posts, names and bios are written by users and shown as written,
   // so they are never sent to the model at all.
-  const promos = await content.translate(items.filter((i) => i.kind === 'promo'), req, { fields: FIELDS.promo });
-  const translated = new Map(promos.map((p) => [p.id, p]));
-  res.json(items.map((i) => translated.get(i.id) ?? i));
+  const promos = await translated(req, res, items.filter((i) => i.kind === 'promo'), FIELDS.promo);
+  const promoById = new Map(promos.map((p) => [p.id, p]));
+  res.json(items.map((i) => promoById.get(i.id) ?? i));
 });
 
 app.get('/announcements', async (req, res) => {
   const rows = db.prepare('SELECT id, tag, title, body, created_at AS createdAt FROM announcements ORDER BY created_at DESC').all();
-  res.json(await content.translate(rows, req, { fields: FIELDS.announcement }));
+  res.json(await translated(req, res, rows, FIELDS.announcement));
+});
+
+// Demo only: forget every translation, to watch content get translated again.
+app.post('/dev/clear-translations', (_req, res) => {
+  res.json({ cleared: cache.clear() });
 });
 
 const port = Number(process.env.PORT ?? 4000);

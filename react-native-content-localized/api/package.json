@@ -14,7 +14,7 @@
     "backfill": "node --env-file-if-exists=.env src/backfill.js"
   },
   "dependencies": {
-    "@babelize/sdk": "^0.2.0",
+    "@babelize/sdk": "^0.2.2",
     "express": "^5.1.0"
   }
 }

@@ -25,8 +25,12 @@
   "settings-screen": {
     "about": "About",
     "api": "API",
-    "changeTheSimulatorsLanguageIn": "Change the simulator's language in Settings › General › Language & Region.",
+    "cacheCleared": "Translation cache cleared",
+    "cacheClearedBody": "{count, plural, one {# translation} other {# translations}} removed. Switch language to watch content being translated again.",
+    "clearTranslationCache": "Clear translation cache",
+    "couldNotClearCache": "Could not clear the cache",
     "language": "Language",
+    "languageHint": "Languages without cached translations are translated live: watch the speed badge on each tab.",
     "manageYourAccountAndPreferences": "Manage your account and preferences",
     "preferences": "Preferences",
     "pushNotifications": "Push notifications",
@@ -54,7 +58,10 @@
   "ui": {
     "checkThatTheApiIs": "Check that the API is running, then try again.",
     "couldntLoadThisPage": "Couldn't load this page",
-    "tryAgain": "Try again"
+    "mathMs": "{Math} ms",
+    "speedBadge": "{locale} · translated in {translate} · loaded in {total}",
+    "tryAgain": "Try again",
+    "var0S": "{var0} s"
   },
   "updates-screen": {
     "newsFromTheNorthwindTeam": "News from the Northwind team",

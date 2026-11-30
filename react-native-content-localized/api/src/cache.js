@@ -18,5 +18,9 @@ export function sqliteCache(file = fileURLToPath(new URL('../translations.db', i
     async setMany(entries) {
       for (const [k, v] of entries) set.run(k, v);
     },
+    /** Forget every translation (the demo's "Clear translation cache" button). */
+    clear() {
+      return Number(db.prepare('DELETE FROM translations').run().changes);
+    },
   };
 }

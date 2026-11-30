@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { useEffect, useState } from 'react';
+import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
@@ -17,10 +17,33 @@ const tabs = [
   { id: 'settings', label: 'app.tabs.settings', icon: '⚙️', Screen: SettingsScreen },
 ] as const;
 
+type TabId = (typeof tabs)[number]['id'];
+
+/** `?tab=shop&lang=ko` from a link (`exp://…/--/?tab=shop&lang=ko` in Expo Go). */
+function linkParams(url: string | null | undefined): { tab?: TabId; lang?: string } {
+  const query = url?.split('?')[1] ?? '';
+  const params = Object.fromEntries(query.split('&').filter(Boolean).map((p) => p.split('=').map(decodeURIComponent)));
+  const tab = tabs.find((x) => x.id === params.tab)?.id;
+  return { tab, lang: params.lang || undefined };
+}
+
 export default function App() {
-  const { t } = useTranslation();
-  const [tab, setTab] = useState<(typeof tabs)[number]['id']>('feed');
+  const { t, i18n } = useTranslation();
+  const [tab, setTab] = useState<TabId>('feed');
   const { Screen } = tabs.find((x) => x.id === tab)!;
+
+  // Open a tab in a language from a link, for demos and screenshots:
+  // xcrun simctl openurl booted "exp://127.0.0.1:8081/--/?tab=shop&lang=ko"
+  useEffect(() => {
+    const open = (url: string | null | undefined) => {
+      const { tab: linked, lang } = linkParams(url);
+      if (lang) void i18n.changeLanguage(lang);
+      if (linked) setTab(linked);
+    };
+    void Linking.getInitialURL().then(open);
+    const sub = Linking.addEventListener('url', ({ url }) => open(url));
+    return () => sub.remove();
+  }, [i18n]);
 
   return (
     <SafeAreaProvider>

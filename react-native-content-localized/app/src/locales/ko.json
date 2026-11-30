@@ -1,0 +1,71 @@
+{
+  "_meta": {
+    "dir": "ltr",
+    "language": "ko"
+  },
+  "app": {
+    "tabs": {
+      "feed": "피드",
+      "settings": "설정",
+      "shop": "상점",
+      "updates": "업데이트"
+    }
+  },
+  "feed-screen": {
+    "feed": "피드",
+    "liked": "좋아요 표시함",
+    "likes": "♥ {itemLikes, plural, other {#개 좋아요}}",
+    "noPostsYetBeThe": "게시물이 없습니다. 첫 번째 소식을 공유해 보세요!",
+    "share": "공유",
+    "sharingIsNotAvailable": "이 데모에서는 공유 기능을 사용할 수 없습니다.",
+    "thisWouldOpenTheShop": "상점이 열리는 위치입니다.",
+    "whatTheCommunityIsBrewing": "커뮤니티의 최신 소식",
+    "youLikedThisPost": "이 게시물을 좋아합니다."
+  },
+  "settings-screen": {
+    "about": "정보",
+    "api": "API",
+    "cacheCleared": "번역 캐시가 지워졌습니다",
+    "cacheClearedBody": "{count, plural, other {#개의 번역이}} 삭제되었습니다. 언어를 전환하여 콘텐츠가 다시 번역되는 것을 확인하세요.",
+    "clearTranslationCache": "번역 캐시 지우기",
+    "couldNotClearCache": "캐시를 지울 수 없습니다",
+    "language": "언어",
+    "languageHint": "캐시된 번역이 없는 언어는 실시간으로 번역됩니다. 각 탭의 속도 배지를 확인하세요.",
+    "manageYourAccountAndPreferences": "계정 및 환경설정 관리",
+    "preferences": "환경설정",
+    "pushNotifications": "푸시 알림",
+    "settings": "설정",
+    "version": "버전",
+    "weeklyNewsletter": "주간 뉴스레터"
+  },
+  "shop-screen": {
+    "addToCart": "장바구니 담기",
+    "addedToCart": "장바구니에 담겼습니다",
+    "all": "전체",
+    "backToShop": "‹ 상점으로 돌아가기",
+    "cancel": "취소",
+    "couldNotSave": "저장할 수 없습니다",
+    "description": "설명",
+    "editProduct": "상품 편집",
+    "editingSavesToTheDatabase": "편집 내용은 데이터베이스에 저장되므로 콘텐츠가 변경될 때 어떤 일이 발생하는지 테스트할 수 있습니다.",
+    "freshCoffeeAndGear": "신선한 커피와 장비를 집 앞까지 배송해 드립니다",
+    "nothingHereYet": "아직 아무것도 없습니다.",
+    "productIsInYourCart": "{name}이(가) 장바구니에 담겼습니다.",
+    "productName": "상품명",
+    "saveChanges": "변경사항 저장",
+    "shop": "상점"
+  },
+  "ui": {
+    "checkThatTheApiIs": "API가 실행 중인지 확인한 후 다시 시도하세요.",
+    "couldntLoadThisPage": "이 페이지를 로드할 수 없습니다.",
+    "mathMs": "{Math}ms",
+    "speedBadge": "{locale} · 번역: {translate} · 로드: {total}",
+    "tryAgain": "다시 시도",
+    "var0S": "{var0}초"
+  },
+  "updates-screen": {
+    "newsFromTheNorthwindTeam": "Northwind 팀의 소식",
+    "updates": "업데이트",
+    "youreAllCaughtUp": "모든 소식을 확인했습니다."
+  }
+}

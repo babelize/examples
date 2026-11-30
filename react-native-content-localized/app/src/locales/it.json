@@ -1,0 +1,71 @@
+{
+  "_meta": {
+    "dir": "ltr",
+    "language": "it"
+  },
+  "app": {
+    "tabs": {
+      "feed": "Feed",
+      "settings": "Impostazioni",
+      "shop": "Negozio",
+      "updates": "Aggiornamenti"
+    }
+  },
+  "feed-screen": {
+    "feed": "Feed",
+    "liked": "Mic Piace",
+    "likes": "♥ {itemLikes, plural, one {# mi piace} many {# mi piace} other {# mi piace}}",
+    "noPostsYetBeThe": "Ancora nessun post. Sii il primo a condividere qualcosa!",
+    "share": "Condividi",
+    "sharingIsNotAvailable": "La condivisione non è disponibile in questa demo.",
+    "thisWouldOpenTheShop": "Questo aprirebbe il negozio.",
+    "whatTheCommunityIsBrewing": "Cosa sta preparando la community",
+    "youLikedThisPost": "Hai messo mi piace a questo post."
+  },
+  "settings-screen": {
+    "about": "Informazioni",
+    "api": "API",
+    "cacheCleared": "Cache delle traduzioni svuotata",
+    "cacheClearedBody": "{count, plural, one {# traduzione rimossa} many {# traduzioni rimosse} other {# traduzioni rimosse}}. Cambia lingua per vedere nuovamente i contenuti tradotti.",
+    "clearTranslationCache": "Svuota cache delle traduzioni",
+    "couldNotClearCache": "Impossibile svuotare la cache",
+    "language": "Lingua",
+    "languageHint": "Le lingue senza traduzioni in cache vengono tradotte in tempo reale: guarda l'indicatore della velocità su ogni scheda.",
+    "manageYourAccountAndPreferences": "Gestisci il tuo account e le preferenze",
+    "preferences": "Preferenze",
+    "pushNotifications": "Notifiche push",
+    "settings": "Impostazioni",
+    "version": "Versione",
+    "weeklyNewsletter": "Newsletter settimanale"
+  },
+  "shop-screen": {
+    "addToCart": "Aggiungi al carrello",
+    "addedToCart": "Aggiunto al carrello",
+    "all": "Tutti",
+    "backToShop": "‹ Torna al negozio",
+    "cancel": "Annulla",
+    "couldNotSave": "Impossibile salvare",
+    "description": "Descrizione",
+    "editProduct": "Modifica prodotto",
+    "editingSavesToTheDatabase": "Le modifiche vengono salvate nel database, così puoi testare cosa succede quando il contenuto cambia.",
+    "freshCoffeeAndGear": "Caffè fresco e attrezzatura, spediti a casa tua",
+    "nothingHereYet": "Non c'è ancora nulla qui.",
+    "productIsInYourCart": "{name} è nel tuo carrello.",
+    "productName": "Nome prodotto",
+    "saveChanges": "Salva modifiche",
+    "shop": "Negozio"
+  },
+  "ui": {
+    "checkThatTheApiIs": "Verifica che l'API sia in esecuzione, quindi riprova.",
+    "couldntLoadThisPage": "Impossibile caricare questa pagina",
+    "mathMs": "{Math} ms",
+    "speedBadge": "{locale} · tradotto in {translate} · caricato in {total}",
+    "tryAgain": "Riprova",
+    "var0S": "{var0} s"
+  },
+  "updates-screen": {
+    "newsFromTheNorthwindTeam": "Notizie dal team di Northwind",
+    "updates": "Aggiornamenti",
+    "youreAllCaughtUp": "Hai letto tutti gli aggiornamenti."
+  }
+}
