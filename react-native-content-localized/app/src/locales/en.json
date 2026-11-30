@@ -3,17 +3,31 @@
     "dir": "ltr",
     "language": "en"
   },
+  "app": {
+    "tabs": {
+      "feed": "Feed",
+      "settings": "Settings",
+      "shop": "Shop",
+      "updates": "Updates"
+    }
+  },
   "feed-screen": {
     "feed": "Feed",
-    "likes": "♥ {itemLikes} likes",
+    "liked": "Liked",
+    "likes": "♥ {itemLikes, plural, one {# like} other {# likes}}",
     "noPostsYetBeThe": "No posts yet. Be the first to share something!",
-    "share": "Share"
+    "share": "Share",
+    "sharingIsNotAvailable": "Sharing is not available in this demo.",
+    "thisWouldOpenTheShop": "This would open the shop.",
+    "whatTheCommunityIsBrewing": "What the community is brewing",
+    "youLikedThisPost": "You liked this post."
   },
   "settings-screen": {
     "about": "About",
     "api": "API",
     "changeTheSimulatorsLanguageIn": "Change the simulator's language in Settings › General › Language & Region.",
     "language": "Language",
+    "manageYourAccountAndPreferences": "Manage your account and preferences",
     "preferences": "Preferences",
     "pushNotifications": "Push notifications",
     "settings": "Settings",
@@ -22,6 +36,7 @@
   },
   "shop-screen": {
     "addToCart": "Add to cart",
+    "addedToCart": "Added to cart",
     "all": "All",
     "backToShop": "‹ Back to shop",
     "cancel": "Cancel",
@@ -29,7 +44,9 @@
     "description": "Description",
     "editProduct": "Edit product",
     "editingSavesToTheDatabase": "Editing saves to the database, so you can test what happens when content changes.",
+    "freshCoffeeAndGear": "Fresh coffee and gear, shipped to your door",
     "nothingHereYet": "Nothing here yet.",
+    "productIsInYourCart": "{name} is in your cart.",
     "productName": "Product name",
     "saveChanges": "Save changes",
     "shop": "Shop"
@@ -40,6 +57,7 @@
     "tryAgain": "Try again"
   },
   "updates-screen": {
+    "newsFromTheNorthwindTeam": "News from the Northwind team",
     "updates": "Updates",
     "youreAllCaughtUp": "You're all caught up."
   }

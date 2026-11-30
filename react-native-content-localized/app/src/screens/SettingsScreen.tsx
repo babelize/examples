@@ -21,7 +21,7 @@ export function SettingsScreen() {
 
   return (
     <ScrollView>
-      <ScreenHeader title={t("settings-screen.settings")} subtitle="Manage your account and preferences" />
+      <ScreenHeader title={t("settings-screen.settings")} subtitle={t("settings-screen.manageYourAccountAndPreferences")} />
       <Text style={s.section}>{t("settings-screen.preferences")}</Text>
       <View style={ui.card}>
         <Row label={t("settings-screen.pushNotifications")}>

@@ -29,14 +29,14 @@ function FeedCard({ item }: { item: FeedItem }) {
       {item.author.bio ? <Text style={s.bio}>{item.author.bio}</Text> : null}
       <Text style={s.text}>{item.text}</Text>
       <View style={s.actions}>
-        <Pressable onPress={() => Alert.alert('Liked', 'You liked this post.')}>
+        <Pressable onPress={() => Alert.alert(t('feed-screen.liked'), t('feed-screen.youLikedThisPost'))}>
           <Text style={s.action}>{t("feed-screen.likes", { itemLikes: item.likes })}</Text>
         </Pressable>
-        <Pressable onPress={() => Alert.alert('Share', 'Sharing is not available in this demo.')}>
+        <Pressable onPress={() => Alert.alert(t('feed-screen.share'), t('feed-screen.sharingIsNotAvailable'))}>
           <Text style={s.action}>{t("feed-screen.share")}</Text>
         </Pressable>
         {item.cta ? (
-          <Pressable onPress={() => Alert.alert(item.cta!, 'This would open the shop.')} style={s.cta}>
+          <Pressable onPress={() => Alert.alert(item.cta!, t('feed-screen.thisWouldOpenTheShop'))} style={s.cta}>
             <Text style={s.ctaText}>{item.cta}</Text>
           </Pressable>
         ) : null}
@@ -53,7 +53,7 @@ export function FeedScreen() {
       data={data ?? []}
       keyExtractor={(i) => i.id}
       renderItem={({ item }) => <FeedCard item={item} />}
-      ListHeaderComponent={<ScreenHeader title={t("feed-screen.feed")} subtitle="What the community is brewing" />}
+      ListHeaderComponent={<ScreenHeader title={t("feed-screen.feed")} subtitle={t("feed-screen.whatTheCommunityIsBrewing")} />}
       ListEmptyComponent={data ? <Text style={s.empty}>{t("feed-screen.noPostsYetBeThe")}</Text> : <LoadState error={error} onRetry={refresh} />}
       refreshControl={<RefreshControl refreshing={refreshing} onRefresh={refresh} />}
     />

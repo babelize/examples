@@ -11,7 +11,7 @@ export function UpdatesScreen() {
     <FlatList
       data={data ?? []}
       keyExtractor={(a) => a.id}
-      ListHeaderComponent={<ScreenHeader title={t("updates-screen.updates")} subtitle="News from the Northwind team" />}
+      ListHeaderComponent={<ScreenHeader title={t("updates-screen.updates")} subtitle={t("updates-screen.newsFromTheNorthwindTeam")} />}
       renderItem={({ item }) => (
         <View style={[ui.card, { gap: 8 }]}>
           <View style={s.row}>

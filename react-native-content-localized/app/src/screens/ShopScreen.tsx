@@ -46,7 +46,7 @@ function ProductDetail({ product, onClose, onSaved }: { product: Product; onClos
             <Text style={s.detailName}>{product.name}</Text>
             <Text style={s.detailPrice}>{price(product.price)}</Text>
             <Text style={s.detailDescription}>{product.description}</Text>
-            <Button label={t("shop-screen.addToCart")} onPress={() => Alert.alert('Added to cart', `${product.name} is in your cart.`)} />
+            <Button label={t("shop-screen.addToCart")} onPress={() => Alert.alert(t('shop-screen.addedToCart'), t('shop-screen.productIsInYourCart', { name: product.name }))} />
             <Button label={t("shop-screen.editProduct")} kind="secondary" onPress={() => setEditing(true)} />
             <Text style={s.hint}>{t("shop-screen.editingSavesToTheDatabase")}</Text>
           </>
@@ -71,7 +71,7 @@ export function ShopScreen() {
         keyExtractor={(p) => p.id}
         ListHeaderComponent={
           <>
-            <ScreenHeader title={t("shop-screen.shop")} subtitle={current?.description ?? 'Fresh coffee and gear, shipped to your door'} />
+            <ScreenHeader title={t("shop-screen.shop")} subtitle={current?.description ?? t('shop-screen.freshCoffeeAndGear')} />
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={s.chips}>
               <Pressable onPress={() => setCategory(undefined)} style={[s.chip, !category && s.chipActive]}>
                 <Text style={[s.chipText, !category && s.chipTextActive]}>{t("shop-screen.all")}</Text>

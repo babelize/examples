@@ -2,22 +2,25 @@ import { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+import { useTranslation } from 'react-i18next';
 import { FeedScreen } from './src/screens/FeedScreen';
 import { ShopScreen } from './src/screens/ShopScreen';
 import { UpdatesScreen } from './src/screens/UpdatesScreen';
 import { SettingsScreen } from './src/screens/SettingsScreen';
 import { colors } from './src/ui';
 
+// Labels are i18n keys, resolved with t() when rendered: a module-level constant runs before the language is known.
 const tabs = [
-  { id: 'feed', label: 'Feed', icon: '🏠', Screen: FeedScreen },
-  { id: 'shop', label: 'Shop', icon: '🛍️', Screen: ShopScreen },
-  { id: 'updates', label: 'Updates', icon: '🔔', Screen: UpdatesScreen },
-  { id: 'settings', label: 'Settings', icon: '⚙️', Screen: SettingsScreen },
+  { id: 'feed', label: 'app.tabs.feed', icon: '🏠', Screen: FeedScreen },
+  { id: 'shop', label: 'app.tabs.shop', icon: '🛍️', Screen: ShopScreen },
+  { id: 'updates', label: 'app.tabs.updates', icon: '🔔', Screen: UpdatesScreen },
+  { id: 'settings', label: 'app.tabs.settings', icon: '⚙️', Screen: SettingsScreen },
 ] as const;
 
 export default function App() {
+  const { t } = useTranslation();
   const [tab, setTab] = useState<(typeof tabs)[number]['id']>('feed');
-  const { Screen } = tabs.find((t) => t.id === tab)!;
+  const { Screen } = tabs.find((x) => x.id === tab)!;
 
   return (
     <SafeAreaProvider>
@@ -27,10 +30,10 @@ export default function App() {
           <Screen />
         </View>
         <SafeAreaView edges={['bottom']} style={s.tabBar}>
-          {tabs.map((t) => (
-            <Pressable key={t.id} onPress={() => setTab(t.id)} style={s.tab} accessibilityRole="tab" accessibilityState={{ selected: tab === t.id }}>
-              <Text style={s.tabIcon}>{t.icon}</Text>
-              <Text style={[s.tabLabel, tab === t.id && s.tabLabelActive]}>{t.label}</Text>
+          {tabs.map((item) => (
+            <Pressable key={item.id} onPress={() => setTab(item.id)} style={s.tab} accessibilityRole="tab" accessibilityState={{ selected: tab === item.id }}>
+              <Text style={s.tabIcon}>{item.icon}</Text>
+              <Text style={[s.tabLabel, tab === item.id && s.tabLabelActive]}>{t(item.label)}</Text>
             </Pressable>
           ))}
         </SafeAreaView>
