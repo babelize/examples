@@ -4,16 +4,31 @@ A small Expo app ("Northwind", a coffee shop with a social feed) and its Node AP
 
 This is the **localized** copy of [react-native-content](../react-native-content). Two parts:
 
-- **UI text in the app** (buttons, titles, alerts): `npx babelize translate --to fr,es,de,ja,hi`, which set up react-i18next and wrote `app/src/locales/*.json`. The app follows the device language.
+- **UI text in the app** (buttons, titles, alerts): `npx babelize translate --to fr,es,de,ja,hi,it,pt-BR,ko`, which set up react-i18next and wrote `app/src/locales/*.json`. The app follows the device language, or the one picked in Settings.
 - **Database content** (products, categories, announcements, feed promos): `@babelize/sdk/server` in the API, at runtime. Translations are cached in `api/translations.db`; the app database keeps one language and gets no new tables. User posts, names and bios are never translated.
 
 The app sends its UI language as `Accept-Language` (`app/src/api.ts`), so database content always matches the UI.
+
+| Translated live (first time) | From the cache | Feed: promos translated, posts as written | Updates in Hindi | Language switcher |
+|---|---|---|---|---|
+| ![Shop in Korean, translated live in 4.5 s](screenshots/1-ko-live.png) | ![Shop in Korean from the cache, 1 ms](screenshots/2-ko-cached.png) | ![Feed in Japanese](screenshots/3-ja-feed.png) | ![Updates in Hindi](screenshots/4-hi-updates.png) | ![Settings with the language switcher](screenshots/5-settings.png) |
+
+## How fast
+
+Each screen shows how its content was served: the language, how long translating took on the server, and the whole request (`ko · 번역: 4.5초 · 로드: 4.5초`). Amber means the model translated it just now, green means it came from the cache.
+
+| | Shop (9 products: name, description, badge) |
+|---|---|
+| First time in a language (Groq `openai/gpt-oss-120b`, free tier) | ~4.5 s |
+| Every time after that | ~1 ms to translate, ~10 ms for the request |
+
+`npm run backfill` (or `warmInBackground()` when content is saved) does the first translation ahead of time, so users only ever see the cached speed. In Settings, **Clear translation cache** wipes the cache to watch live translation again; Italian, Portuguese and Korean are never backfilled, so they show it the first time.
 
 ## What's in it
 
 | Where | What | Translate? |
 |---|---|---|
-| `app/` | Expo app: Feed, Shop, Updates, Settings tabs. UI text is hardcoded. | Yes, at build time (`@babelize/metro`) |
+| `app/` | Expo app: Feed, Shop, Updates, Settings tabs | UI text: yes, with `npx babelize translate` (react-i18next, bundled locale files) |
 | `api/` | Express + SQLite (`node:sqlite`). Products, categories, announcements | Yes, at runtime (`@babelize/sdk/server`) |
 | `api/` | Feed promos: label ("Sponsored"), text, call to action | Yes |
 | `api/` | Feed posts, names, handles, bios (written by users, in several languages) | **No**, shown as written |
@@ -25,6 +40,13 @@ Test cases built into the data:
 - A multi-paragraph description (`Orange blossom cold brew`)
 - User posts in Spanish and Japanese, which must not be touched
 - **Edit product** in the app saves to the database, to test what happens when content changes
+- **Settings** switches between 9 languages at runtime: the UI from the bundled locale files, the content from the API
+
+Open a tab in a language from a link, for demos and screenshots (in Expo Go, restart the app between links):
+
+```bash
+xcrun simctl openurl booted "exp://127.0.0.1:8081/--/?tab=shop&lang=ko"
+```
 
 ## Run it
 
