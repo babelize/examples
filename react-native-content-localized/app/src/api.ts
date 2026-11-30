@@ -42,14 +42,34 @@ export interface Announcement {
   createdAt: string;
 }
 
+/** How a response was served: its language and how long translating and loading took. */
+export interface LoadTiming {
+  locale: string;
+  translateMs: number;
+  totalMs: number;
+}
+
+const timings = new WeakMap<object, LoadTiming>();
+
+/** The timing of a response returned by `api.*` (for the speed badge). */
+export function timingOf(data: unknown): LoadTiming | undefined {
+  return data && typeof data === 'object' ? timings.get(data) : undefined;
+}
+
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
+  const started = Date.now();
   const res = await fetch(`${API_URL}${path}`, {
     ...init,
     // The API translates database content into the language the UI is shown in.
     headers: { 'Content-Type': 'application/json', 'Accept-Language': i18n.language, ...init?.headers },
   });
   if (!res.ok) throw new Error(`${res.status} ${await res.text()}`);
-  return res.json() as Promise<T>;
+  const data = (await res.json()) as T;
+  const translateMs = Number(res.headers.get('x-translate-ms'));
+  if (data && typeof data === 'object' && !Number.isNaN(translateMs)) {
+    timings.set(data as object, { locale: res.headers.get('x-content-locale') ?? i18n.language, translateMs, totalMs: Date.now() - started });
+  }
+  return data;
 }
 
 export const api = {
@@ -59,4 +79,6 @@ export const api = {
     request<Product>(`/products/${id}`, { method: 'PUT', body: JSON.stringify(patch) }),
   feed: () => request<FeedItem[]>('/feed'),
   announcements: () => request<Announcement[]>('/announcements'),
+  /** Demo only: forget every cached translation. */
+  clearTranslations: () => request<{ cleared: number }>('/dev/clear-translations', { method: 'POST' }),
 };

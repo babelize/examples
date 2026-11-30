@@ -16,7 +16,10 @@ function pickProvider() {
   throw new Error('No translation key. Copy .env.example to .env and set one key.');
 }
 
-export const LOCALES = ['fr', 'es', 'de', 'ja', 'hi'];
+// it, pt-BR and ko aren't backfilled: switching to them shows live translation speed.
+export const LOCALES = ['fr', 'es', 'de', 'ja', 'hi', 'it', 'pt-BR', 'ko'];
+
+export const cache = sqliteCache();
 
 export const content = createContentTranslator({
   provider: pickProvider(),
@@ -26,7 +29,7 @@ export const content = createContentTranslator({
   doNotTranslate: ['Northwind'],
   // Kept in api/translations.db, so translations survive restarts and `npm run backfill`
   // warms the same cache the server reads. With several servers, use redisCache(client).
-  cache: sqliteCache(),
+  cache,
 });
 
 /** Which fields to translate, and what each one is (helps with short text like "Light roast"). */

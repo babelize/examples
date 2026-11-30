@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next";
 import { Alert, FlatList, Pressable, RefreshControl, StyleSheet, Text, View } from 'react-native';
 import { api, type FeedItem } from '../api';
 import { useLoad } from '../useLoad';
-import { Badge, colors, LoadState, ScreenHeader, styles as ui } from '../ui';
+import { Badge, colors, LoadState, ScreenHeader, SpeedBadge, styles as ui } from '../ui';
 
 function timeAgo(iso: string): string {
   const minutes = Math.round((Date.now() - new Date(iso).getTime()) / 60_000);
@@ -47,13 +47,13 @@ function FeedCard({ item }: { item: FeedItem }) {
 
 export function FeedScreen() {
   const { t } = useTranslation();
-  const { data, error, refreshing, refresh } = useLoad(api.feed);
+  const { data, timing, error, refreshing, refresh } = useLoad(api.feed);
   return (
     <FlatList
       data={data ?? []}
       keyExtractor={(i) => i.id}
       renderItem={({ item }) => <FeedCard item={item} />}
-      ListHeaderComponent={<ScreenHeader title={t("feed-screen.feed")} subtitle={t("feed-screen.whatTheCommunityIsBrewing")} />}
+      ListHeaderComponent={<><ScreenHeader title={t("feed-screen.feed")} subtitle={t("feed-screen.whatTheCommunityIsBrewing")} /><SpeedBadge timing={timing} /></>}
       ListEmptyComponent={data ? <Text style={s.empty}>{t("feed-screen.noPostsYetBeThe")}</Text> : <LoadState error={error} onRetry={refresh} />}
       refreshControl={<RefreshControl refreshing={refreshing} onRefresh={refresh} />}
     />

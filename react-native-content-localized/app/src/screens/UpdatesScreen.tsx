@@ -2,16 +2,16 @@ import { useTranslation } from "react-i18next";
 import { FlatList, RefreshControl, StyleSheet, Text, View } from 'react-native';
 import { api } from '../api';
 import { useLoad } from '../useLoad';
-import { Badge, colors, LoadState, ScreenHeader, styles as ui } from '../ui';
+import { Badge, colors, LoadState, ScreenHeader, SpeedBadge, styles as ui } from '../ui';
 
 export function UpdatesScreen() {
   const { t } = useTranslation();
-  const { data, error, refreshing, refresh } = useLoad(api.announcements);
+  const { data, timing, error, refreshing, refresh } = useLoad(api.announcements);
   return (
     <FlatList
       data={data ?? []}
       keyExtractor={(a) => a.id}
-      ListHeaderComponent={<ScreenHeader title={t("updates-screen.updates")} subtitle={t("updates-screen.newsFromTheNorthwindTeam")} />}
+      ListHeaderComponent={<><ScreenHeader title={t("updates-screen.updates")} subtitle={t("updates-screen.newsFromTheNorthwindTeam")} /><SpeedBadge timing={timing} /></>}
       renderItem={({ item }) => (
         <View style={[ui.card, { gap: 8 }]}>
           <View style={s.row}>

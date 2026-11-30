@@ -4,7 +4,7 @@ import { Alert, FlatList, Modal, Pressable, RefreshControl, ScrollView, StyleShe
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { api, type Product } from '../api';
 import { useLoad } from '../useLoad';
-import { Badge, Button, colors, LoadState, ScreenHeader, styles as ui } from '../ui';
+import { Badge, Button, colors, LoadState, ScreenHeader, SpeedBadge, styles as ui } from '../ui';
 
 const price = (n: number) => `$${n.toFixed(2)}`;
 
@@ -72,6 +72,7 @@ export function ShopScreen() {
         ListHeaderComponent={
           <>
             <ScreenHeader title={t("shop-screen.shop")} subtitle={current?.description ?? t('shop-screen.freshCoffeeAndGear')} />
+            <SpeedBadge timing={products.timing} />
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={s.chips}>
               <Pressable onPress={() => setCategory(undefined)} style={[s.chip, !category && s.chipActive]}>
                 <Text style={[s.chipText, !category && s.chipTextActive]}>{t("shop-screen.all")}</Text>

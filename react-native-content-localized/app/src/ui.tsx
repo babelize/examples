@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-native';
+import type { LoadTiming } from './api';
 import type { ReactNode } from 'react';
 
 export const colors = {
@@ -41,6 +42,21 @@ export function Button({ label, onPress, kind = 'primary' }: { label: string; on
   );
 }
 
+/** How fast this screen's content came back, in which language. */
+export function SpeedBadge({ timing }: { timing?: LoadTiming }) {
+  const { t } = useTranslation();
+  if (!timing) return null;
+  const slow = timing.translateMs > 100;
+  const ms = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(1)} s` : `${Math.round(n)} ms`);
+  return (
+    <View style={[styles.speed, slow && styles.speedSlow]}>
+      <Text style={[styles.speedText, slow && styles.speedTextSlow]}>
+        {t('ui.speedBadge', { locale: timing.locale, translate: ms(timing.translateMs), total: ms(timing.totalMs) })}
+      </Text>
+    </View>
+  );
+}
+
 export function LoadState({ error, onRetry }: { error: string | null; onRetry: () => void }) {
   const { t } = useTranslation();
   if (!error) return <ActivityIndicator style={{ marginTop: 40 }} color={colors.accent} />;
@@ -76,5 +92,9 @@ export const styles = StyleSheet.create({
   error: { margin: 16, padding: 16, gap: 8, backgroundColor: colors.card, borderRadius: 14 },
   errorTitle: { fontSize: 17, fontWeight: '600', color: colors.text },
   errorBody: { color: colors.muted },
+  speed: { alignSelf: 'flex-start', marginHorizontal: 16, marginBottom: 10, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999, backgroundColor: colors.accentSoft },
+  speedSlow: { backgroundColor: '#fef3c7' },
+  speedText: { fontSize: 12, fontWeight: '600', color: '#047857', fontFamily: 'Menlo' },
+  speedTextSlow: { color: colors.warn },
   errorDetail: { color: colors.warn, fontSize: 12, fontFamily: 'Menlo' },
 });

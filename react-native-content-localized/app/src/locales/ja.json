@@ -24,7 +24,6 @@
   },
   "settings-screen": {
     "about": "情報",
-    "changeTheSimulatorsLanguageIn": "シミュレータの言語を変更するには、「設定」›「一般」›「言語と地域」を開いてください。",
     "language": "言語",
     "manageYourAccountAndPreferences": "アカウントと環境設定の管理",
     "preferences": "環境設定",
