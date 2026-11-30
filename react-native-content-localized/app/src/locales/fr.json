@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "dir": "ltr",
+    "language": "fr"
+  },
+  "feed-screen": {
+    "feed": "Fil d'actualité",
+    "likes": "♥ {itemLikes, plural, one {# mention J'aime} many {# mentions J'aime} other {# mentions J'aime}}",
+    "noPostsYetBeThe": "Aucune publication pour le moment. Soyez le premier à partager quelque chose !",
+    "share": "Partager"
+  },
+  "settings-screen": {
+    "about": "À propos",
+    "api": "API",
+    "changeTheSimulatorsLanguageIn": "Modifiez la langue du simulateur dans Réglages › Général › Langue et région.",
+    "language": "Langue",
+    "preferences": "Préférences",
+    "pushNotifications": "Notifications push",
+    "settings": "Paramètres",
+    "version": "Version",
+    "weeklyNewsletter": "Lettre d'information hebdomadaire"
+  },
+  "shop-screen": {
+    "addToCart": "Ajouter au panier",
+    "all": "Tout",
+    "backToShop": "‹ Retour à la boutique",
+    "cancel": "Annuler",
+    "couldNotSave": "Enregistrement impossible",
+    "description": "Description",
+    "editProduct": "Modifier le produit",
+    "editingSavesToTheDatabase": "Les modifications sont enregistrées dans la base de données, ce qui vous permet de tester le comportement en cas de changement de contenu.",
+    "nothingHereYet": "Rien pour le moment.",
+    "productName": "Nom du produit",
+    "saveChanges": "Enregistrer les modifications",
+    "shop": "Boutique"
+  },
+  "ui": {
+    "checkThatTheApiIs": "Vérifiez que l'API est en cours d'exécution, puis réessayez.",
+    "couldntLoadThisPage": "Impossible de charger cette page",
+    "tryAgain": "Réessayer"
+  },
+  "updates-screen": {
+    "updates": "Mises à jour",
+    "youreAllCaughtUp": "Vous êtes à jour."
+  }
+}

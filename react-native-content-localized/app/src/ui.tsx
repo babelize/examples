@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-native';
 import type { ReactNode } from 'react';
 
@@ -41,13 +42,14 @@ export function Button({ label, onPress, kind = 'primary' }: { label: string; on
 }
 
 export function LoadState({ error, onRetry }: { error: string | null; onRetry: () => void }) {
+  const { t } = useTranslation();
   if (!error) return <ActivityIndicator style={{ marginTop: 40 }} color={colors.accent} />;
   return (
     <View style={styles.error}>
-      <Text style={styles.errorTitle}>Couldn't load this page</Text>
-      <Text style={styles.errorBody}>Check that the API is running, then try again.</Text>
+      <Text style={styles.errorTitle}>{t("ui.couldntLoadThisPage")}</Text>
+      <Text style={styles.errorBody}>{t("ui.checkThatTheApiIs")}</Text>
       <Text style={styles.errorDetail}>{error}</Text>
-      <Button label="Try again" onPress={onRetry} />
+      <Button label={t("ui.tryAgain")} onPress={onRetry} />
     </View>
   );
 }

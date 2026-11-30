@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import { useState } from 'react';
 import { ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 import { API_URL } from '../api';
@@ -13,29 +14,30 @@ function Row({ label, value, children }: { label: string; value?: string; childr
 }
 
 export function SettingsScreen() {
+  const { t } = useTranslation();
   const [notifications, setNotifications] = useState(true);
   const [newsletter, setNewsletter] = useState(false);
   const deviceLocale = Intl.DateTimeFormat().resolvedOptions().locale;
 
   return (
     <ScrollView>
-      <ScreenHeader title="Settings" subtitle="Manage your account and preferences" />
-      <Text style={s.section}>Preferences</Text>
+      <ScreenHeader title={t("settings-screen.settings")} subtitle="Manage your account and preferences" />
+      <Text style={s.section}>{t("settings-screen.preferences")}</Text>
       <View style={ui.card}>
-        <Row label="Push notifications">
+        <Row label={t("settings-screen.pushNotifications")}>
           <Switch value={notifications} onValueChange={setNotifications} trackColor={{ true: colors.accent }} />
         </Row>
-        <Row label="Weekly newsletter">
+        <Row label={t("settings-screen.weeklyNewsletter")}>
           <Switch value={newsletter} onValueChange={setNewsletter} trackColor={{ true: colors.accent }} />
         </Row>
-        <Row label="Language" value={deviceLocale} />
+        <Row label={t("settings-screen.language")} value={deviceLocale} />
       </View>
-      <Text style={s.section}>About</Text>
+      <Text style={s.section}>{t("settings-screen.about")}</Text>
       <View style={ui.card}>
-        <Row label="Version" value="1.0.0" />
-        <Row label="API" value={API_URL} />
+        <Row label={t("settings-screen.version")} value="1.0.0" />
+        <Row label={t("settings-screen.api")} value={API_URL} />
       </View>
-      <Text style={s.footer}>Change the simulator's language in Settings › General › Language & Region.</Text>
+      <Text style={s.footer}>{t("settings-screen.changeTheSimulatorsLanguageIn")}</Text>
     </ScrollView>
   );
 }

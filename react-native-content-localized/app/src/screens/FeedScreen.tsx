@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import { Alert, FlatList, Pressable, RefreshControl, StyleSheet, Text, View } from 'react-native';
 import { api, type FeedItem } from '../api';
 import { useLoad } from '../useLoad';
@@ -11,6 +12,7 @@ function timeAgo(iso: string): string {
 }
 
 function FeedCard({ item }: { item: FeedItem }) {
+  const { t } = useTranslation();
   const promo = item.kind === 'promo';
   return (
     <View style={[ui.card, promo && s.promo]}>
@@ -28,10 +30,10 @@ function FeedCard({ item }: { item: FeedItem }) {
       <Text style={s.text}>{item.text}</Text>
       <View style={s.actions}>
         <Pressable onPress={() => Alert.alert('Liked', 'You liked this post.')}>
-          <Text style={s.action}>♥ {item.likes} likes</Text>
+          <Text style={s.action}>{t("feed-screen.likes", { itemLikes: item.likes })}</Text>
         </Pressable>
         <Pressable onPress={() => Alert.alert('Share', 'Sharing is not available in this demo.')}>
-          <Text style={s.action}>Share</Text>
+          <Text style={s.action}>{t("feed-screen.share")}</Text>
         </Pressable>
         {item.cta ? (
           <Pressable onPress={() => Alert.alert(item.cta!, 'This would open the shop.')} style={s.cta}>
@@ -44,14 +46,15 @@ function FeedCard({ item }: { item: FeedItem }) {
 }
 
 export function FeedScreen() {
+  const { t } = useTranslation();
   const { data, error, refreshing, refresh } = useLoad(api.feed);
   return (
     <FlatList
       data={data ?? []}
       keyExtractor={(i) => i.id}
       renderItem={({ item }) => <FeedCard item={item} />}
-      ListHeaderComponent={<ScreenHeader title="Feed" subtitle="What the community is brewing" />}
-      ListEmptyComponent={data ? <Text style={s.empty}>No posts yet. Be the first to share something!</Text> : <LoadState error={error} onRetry={refresh} />}
+      ListHeaderComponent={<ScreenHeader title={t("feed-screen.feed")} subtitle="What the community is brewing" />}
+      ListEmptyComponent={data ? <Text style={s.empty}>{t("feed-screen.noPostsYetBeThe")}</Text> : <LoadState error={error} onRetry={refresh} />}
       refreshControl={<RefreshControl refreshing={refreshing} onRefresh={refresh} />}
     />
   );

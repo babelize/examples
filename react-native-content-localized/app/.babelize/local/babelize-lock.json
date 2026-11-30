@@ -1,0 +1,362 @@
+{
+  "version": "1.0",
+  "projectId": "local",
+  "updatedAt": "2026-11-30T17:57:41.126Z",
+  "keys": {
+    "feed-screen.likes": {
+      "sourceHash": "ef0701bc489db525d4527aed7d3416c6392aa858ee54fe73ba0c268a5bec9b91",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "♥ {itemLikes, plural, one {# mention J'aime} many {# mentions J'aime} other {# mentions J'aime}}",
+        "es": "♥ {itemLikes, plural, one {# Me gusta} many {# Me gusta} other {# Me gusta}}",
+        "de": "♥ {itemLikes, plural, one {# „Like“} other {# „Likes“}}",
+        "ja": "♥ {itemLikes, plural, other {# 件の「いいね！」}}",
+        "hi": "♥ {itemLikes, plural, one {# लाइक} other {# लाइक्स}}"
+      },
+      "metadata": {}
+    },
+    "feed-screen.share": {
+      "sourceHash": "29887a5ff9846ccc23327565a07e17fa6dcaea6211f1898ae825f84ae38f4223",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Partager",
+        "es": "Compartir",
+        "de": "Teilen",
+        "ja": "共有",
+        "hi": "शेयर करें"
+      },
+      "metadata": {}
+    },
+    "feed-screen.feed": {
+      "sourceHash": "396c3cb18f811a18a0859bd18bf8094c9dedcbbe92651bbd3aa7a6e0e6e3aee8",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Fil d'actualité",
+        "es": "Feed",
+        "de": "Feed",
+        "ja": "フィード",
+        "hi": "फ़ीड"
+      },
+      "metadata": {}
+    },
+    "feed-screen.noPostsYetBeThe": {
+      "sourceHash": "e9e8a59124bbc0987a8db2b103db843a97d0234da202102becae24e27f76e270",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Aucune publication pour le moment. Soyez le premier à partager quelque chose !",
+        "es": "Todavía no hay publicaciones. ¡Sé el primero en compartir algo!",
+        "de": "Noch keine Beiträge. Teile als Erster etwas!",
+        "ja": "投稿はまだありません。最初の投稿をシェアしましょう！",
+        "hi": "अभी तक कोई पोस्ट नहीं है। कुछ शेयर करने वाले पहले व्यक्ति बनें!"
+      },
+      "metadata": {}
+    },
+    "settings-screen.settings": {
+      "sourceHash": "74a883a037bc227f91891ab654a753d3a99f31ab06ae5b5d2b6e594a692b41f8",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Paramètres",
+        "es": "Ajustes",
+        "de": "Einstellungen",
+        "ja": "設定",
+        "hi": "सेटिंग्स"
+      },
+      "metadata": {}
+    },
+    "settings-screen.preferences": {
+      "sourceHash": "66962f72a08883733c35df6f82a049b929f9579f19c4bc083ac99bead602eab3",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Préférences",
+        "es": "Preferencias",
+        "de": "Präferenzen",
+        "ja": "環境設定",
+        "hi": "प्राथमिकताएं"
+      },
+      "metadata": {}
+    },
+    "settings-screen.pushNotifications": {
+      "sourceHash": "a1fa4443fe4abe63d6a29c433e4e8f23604c6bda89d6cec04bc261b5021f74e4",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Notifications push",
+        "es": "Notificaciones push",
+        "de": "Push-Benachrichtigungen",
+        "ja": "プッシュ通知",
+        "hi": "पुश नोटिफिकेशन"
+      },
+      "metadata": {}
+    },
+    "settings-screen.weeklyNewsletter": {
+      "sourceHash": "d4f38dc5239812e17d8c1a1ad73ef1ab2e50d9625322eedf6629dc208a1f1c96",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Lettre d'information hebdomadaire",
+        "es": "Boletín semanal",
+        "de": "Wöchentlicher Newsletter",
+        "ja": "週刊ニュースレター",
+        "hi": "साัปताहिक न्यूज़लेटर"
+      },
+      "metadata": {}
+    },
+    "settings-screen.language": {
+      "sourceHash": "a4fe65264ef7dbb38d104b1e81eb3350f3142f3d16f32bdec39b1d9b42c1b8d1",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Langue",
+        "es": "Idioma",
+        "de": "Sprache",
+        "ja": "言語",
+        "hi": "भाषा"
+      },
+      "metadata": {}
+    },
+    "settings-screen.about": {
+      "sourceHash": "4efca0d10c5feb8e9b35eb1d994f2905bb71714e6a271f511d713b539ea5faa1",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "À propos",
+        "es": "Acerca de",
+        "de": "Über",
+        "ja": "情報",
+        "hi": "के बारे में"
+      },
+      "metadata": {}
+    },
+    "settings-screen.version": {
+      "sourceHash": "dd167905de0defcaf72de673ee44c07431770d129ccffab286bd2edfdaf62396",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "es": "Versión",
+        "ja": "バージョン",
+        "hi": "संस्करण"
+      },
+      "metadata": {}
+    },
+    "settings-screen.api": {
+      "sourceHash": "c8e5998f6a3955c21d858936fe05c69621724d7f825c6e17793002a0fa798bf9",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "API",
+        "es": "API",
+        "de": "API"
+      },
+      "metadata": {}
+    },
+    "settings-screen.changeTheSimulatorsLanguageIn": {
+      "sourceHash": "91faff67c1bddb1f83c7d702ab2b0f102b2423954b7e0821cce559ac8a8da653",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Modifiez la langue du simulateur dans Réglages › Général › Langue et région.",
+        "es": "Cambia el idioma del simulador en Ajustes › General › Idioma y región.",
+        "de": "Ändere die Sprache des Simulators unter Einstellungen › Allgemein › Sprache & Region.",
+        "ja": "シミュレータの言語を変更するには、「設定」›「一般」›「言語と地域」を開いてください。",
+        "hi": "Settings › General › Language & Region में सिम्युलेटर की भाषा बदलें।"
+      },
+      "metadata": {}
+    },
+    "shop-screen.couldNotSave": {
+      "sourceHash": "16efcd21d74fc1d209855cf3bc9a19da1839f4d3f720689586dffbd128477f25",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Enregistrement impossible",
+        "es": "No se pudo guardar",
+        "de": "Speichern fehlgeschlagen",
+        "ja": "保存できませんでした",
+        "hi": "सहेजा नहीं जा सका"
+      },
+      "metadata": {}
+    },
+    "shop-screen.backToShop": {
+      "sourceHash": "71a41c89a034c6610817f51ca2580102dc47a2efeb6577ba23f9403f73b432ca",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "‹ Retour à la boutique",
+        "es": "‹ Volver a la tienda",
+        "de": "‹ Zurück zum Shop",
+        "ja": "‹ ショップに戻る",
+        "hi": "‹ दुकान पर वापस जाएं"
+      },
+      "metadata": {}
+    },
+    "shop-screen.productName": {
+      "sourceHash": "bfa93eb4d4fef9df9cb3bf27e0950171c210d73b8c710a435a5893c5d4f23e13",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Nom du produit",
+        "es": "Nombre del producto",
+        "de": "Produktname",
+        "ja": "商品名",
+        "hi": "उत्पाद का नाम"
+      },
+      "metadata": {}
+    },
+    "shop-screen.description": {
+      "sourceHash": "526e0087cc3f254d9f86f6c7d8e23d954c4dfda2b312efc29194ae8a860106ba",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "es": "Descripción",
+        "de": "Beschreibung",
+        "ja": "説明",
+        "hi": "विवरण"
+      },
+      "metadata": {}
+    },
+    "shop-screen.saveChanges": {
+      "sourceHash": "dd0ae7a5cbcf233968657563dce34639e681861e2df6d3f845c08d49981c0999",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Enregistrer les modifications",
+        "es": "Guardar cambios",
+        "de": "Änderungen speichern",
+        "ja": "変更を保存",
+        "hi": "परिवर्तन सहेजें"
+      },
+      "metadata": {}
+    },
+    "shop-screen.cancel": {
+      "sourceHash": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Annuler",
+        "es": "Cancelar",
+        "de": "Abbrechen",
+        "ja": "キャンセル",
+        "hi": "रद्द करें"
+      },
+      "metadata": {}
+    },
+    "shop-screen.addToCart": {
+      "sourceHash": "0e9408353c729c32f0526ff76154d8ba7111e88d81d11ca46458feb04e83350f",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Ajouter au panier",
+        "es": "Añadir al carrito",
+        "de": "In den Warenkorb",
+        "ja": "カートに追加",
+        "hi": "कार्ट में जोड़ें"
+      },
+      "metadata": {}
+    },
+    "shop-screen.editProduct": {
+      "sourceHash": "42b34c0a0cb046cce4bf43d58ab22939c4f44e469d517997e4710f23e2df747f",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Modifier le produit",
+        "es": "Editar producto",
+        "de": "Produkt bearbeiten",
+        "ja": "商品を編集",
+        "hi": "उत्पाद संपादित करें"
+      },
+      "metadata": {}
+    },
+    "shop-screen.editingSavesToTheDatabase": {
+      "sourceHash": "5d09be6a8c7feb49f215585ed157af48f0be2cf380804998ee621b47733a1369",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Les modifications sont enregistrées dans la base de données, ce qui vous permet de tester le comportement en cas de changement de contenu.",
+        "es": "Los cambios se guardan en la base de datos, por lo que puedes probar qué ocurre al modificar el contenido.",
+        "de": "Änderungen werden in der Datenbank gespeichert, sodass du testen kannst, was bei Inhaltsänderungen passiert.",
+        "ja": "編集内容はデータベースに保存されるため、コンテンツ変更時の動作をテストできます。",
+        "hi": "संपादन डेटाबेस में सहेजता है, जिससे आप यह परीक्षण कर सकते हैं कि सामग्री बदलने पर क्या होता है।"
+      },
+      "metadata": {}
+    },
+    "shop-screen.shop": {
+      "sourceHash": "d00aae6b7fbf77a4566d8df36805d7ae973894da9f533ec96516b31e028b71eb",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Boutique",
+        "es": "Tienda",
+        "de": "Shop",
+        "ja": "ショップ",
+        "hi": "दुकान"
+      },
+      "metadata": {}
+    },
+    "shop-screen.all": {
+      "sourceHash": "a52ace420f2175d08b1577a1bea5445e36801229c074ef9ed6c55a73401fd9c2",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Tout",
+        "es": "Todos",
+        "de": "Alle",
+        "ja": "すべて",
+        "hi": "सभी"
+      },
+      "metadata": {}
+    },
+    "shop-screen.nothingHereYet": {
+      "sourceHash": "2de5247a982a1cd69ea503d6cdda6038bc4f2b8b931f14ac94142a2eef9f102c",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Rien pour le moment.",
+        "es": "Aún no hay nada aquí.",
+        "de": "Hier gibt es noch nichts.",
+        "ja": "まだ何もありません。",
+        "hi": "यहाँ अभी कुछ नहीं है।"
+      },
+      "metadata": {}
+    },
+    "updates-screen.updates": {
+      "sourceHash": "22e2bada8f1c65cd83f4ba976f0027c5dd7cb81d5d2199cd1b0130792841eef4",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Mises à jour",
+        "es": "Actualizaciones",
+        "de": "Aktualisierungen",
+        "ja": "アップデート",
+        "hi": "अपडेट"
+      },
+      "metadata": {}
+    },
+    "updates-screen.youreAllCaughtUp": {
+      "sourceHash": "aebca55641976f4b8900fb92eae1e81e1fc683bd64a1647ad030ebe709213fdf",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Vous êtes à jour.",
+        "es": "Estás al día.",
+        "de": "Du bist auf dem neuesten Stand.",
+        "ja": "最新の状態です。",
+        "hi": "आप सभी अपडेट देख चुके हैं।"
+      },
+      "metadata": {}
+    },
+    "ui.couldntLoadThisPage": {
+      "sourceHash": "63ef97154600017b6e3faa964efc667abed0a30029c6c1fec0518b6b86a32bc7",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Impossible de charger cette page",
+        "es": "No se ha podido cargar esta página",
+        "de": "Diese Seite konnte nicht geladen werden",
+        "ja": "このページを読み込めませんでした",
+        "hi": "यह पृष्ठ लोड नहीं हो सका"
+      },
+      "metadata": {}
+    },
+    "ui.checkThatTheApiIs": {
+      "sourceHash": "05ce288938c42dc4e347bb311589f3525030e742c1e352570d245571732b8c27",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Vérifiez que l'API est en cours d'exécution, puis réessayez.",
+        "es": "Comprueba que la API esté en ejecución e inténtalo de nuevo.",
+        "de": "Überprüfe, ob die API läuft, und versuche es dann noch einmal.",
+        "ja": "APIが実行されていることを確認してから、もう一度お試しください。",
+        "hi": "जाँच करें कि API चल रहा है या नहीं, फिर पुनः प्रयास करें।"
+      },
+      "metadata": {}
+    },
+    "ui.tryAgain": {
+      "sourceHash": "d8b8392e2c542950ca64867168e4ef87d4ad606882d5898f826b51c6d553988f",
+      "translatedAt": "2026-11-30T17:57:41.124Z",
+      "languages": {
+        "fr": "Réessayer",
+        "es": "Reintentar",
+        "de": "Erneut versuchen",
+        "ja": "もう一度試す",
+        "hi": "पुनः प्रयास करें"
+      },
+      "metadata": {}
+    }
+  }
+}

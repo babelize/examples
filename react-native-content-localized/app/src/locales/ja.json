@@ -1,0 +1,45 @@
+{
+  "_meta": {
+    "dir": "ltr",
+    "language": "ja"
+  },
+  "feed-screen": {
+    "feed": "フィード",
+    "likes": "♥ {itemLikes, plural, other {# 件の「いいね！」}}",
+    "noPostsYetBeThe": "投稿はまだありません。最初の投稿をシェアしましょう！",
+    "share": "共有"
+  },
+  "settings-screen": {
+    "about": "情報",
+    "changeTheSimulatorsLanguageIn": "シミュレータの言語を変更するには、「設定」›「一般」›「言語と地域」を開いてください。",
+    "language": "言語",
+    "preferences": "環境設定",
+    "pushNotifications": "プッシュ通知",
+    "settings": "設定",
+    "version": "バージョン",
+    "weeklyNewsletter": "週刊ニュースレター"
+  },
+  "shop-screen": {
+    "addToCart": "カートに追加",
+    "all": "すべて",
+    "backToShop": "‹ ショップに戻る",
+    "cancel": "キャンセル",
+    "couldNotSave": "保存できませんでした",
+    "description": "説明",
+    "editProduct": "商品を編集",
+    "editingSavesToTheDatabase": "編集内容はデータベースに保存されるため、コンテンツ変更時の動作をテストできます。",
+    "nothingHereYet": "まだ何もありません。",
+    "productName": "商品名",
+    "saveChanges": "変更を保存",
+    "shop": "ショップ"
+  },
+  "ui": {
+    "checkThatTheApiIs": "APIが実行されていることを確認してから、もう一度お試しください。",
+    "couldntLoadThisPage": "このページを読み込めませんでした",
+    "tryAgain": "もう一度試す"
+  },
+  "updates-screen": {
+    "updates": "アップデート",
+    "youreAllCaughtUp": "最新の状態です。"
+  }
+}

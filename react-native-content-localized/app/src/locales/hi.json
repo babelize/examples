@@ -1,0 +1,45 @@
+{
+  "_meta": {
+    "dir": "ltr",
+    "language": "hi"
+  },
+  "feed-screen": {
+    "feed": "फ़ीड",
+    "likes": "♥ {itemLikes, plural, one {# लाइक} other {# लाइक्स}}",
+    "noPostsYetBeThe": "अभी तक कोई पोस्ट नहीं है। कुछ शेयर करने वाले पहले व्यक्ति बनें!",
+    "share": "शेयर करें"
+  },
+  "settings-screen": {
+    "about": "के बारे में",
+    "changeTheSimulatorsLanguageIn": "Settings › General › Language & Region में सिम्युलेटर की भाषा बदलें।",
+    "language": "भाषा",
+    "preferences": "प्राथमिकताएं",
+    "pushNotifications": "पुश नोटिफिकेशन",
+    "settings": "सेटिंग्स",
+    "version": "संस्करण",
+    "weeklyNewsletter": "साัปताहिक न्यूज़लेटर"
+  },
+  "shop-screen": {
+    "addToCart": "कार्ट में जोड़ें",
+    "all": "सभी",
+    "backToShop": "‹ दुकान पर वापस जाएं",
+    "cancel": "रद्द करें",
+    "couldNotSave": "सहेजा नहीं जा सका",
+    "description": "विवरण",
+    "editProduct": "उत्पाद संपादित करें",
+    "editingSavesToTheDatabase": "संपादन डेटाबेस में सहेजता है, जिससे आप यह परीक्षण कर सकते हैं कि सामग्री बदलने पर क्या होता है।",
+    "nothingHereYet": "यहाँ अभी कुछ नहीं है।",
+    "productName": "उत्पाद का नाम",
+    "saveChanges": "परिवर्तन सहेजें",
+    "shop": "दुकान"
+  },
+  "ui": {
+    "checkThatTheApiIs": "जाँच करें कि API चल रहा है या नहीं, फिर पुनः प्रयास करें।",
+    "couldntLoadThisPage": "यह पृष्ठ लोड नहीं हो सका",
+    "tryAgain": "पुनः प्रयास करें"
+  },
+  "updates-screen": {
+    "updates": "अपडेट",
+    "youreAllCaughtUp": "आप सभी अपडेट देख चुके हैं।"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "dir": "ltr",
+    "language": "en"
+  },
+  "feed-screen": {
+    "feed": "Feed",
+    "likes": "♥ {itemLikes} likes",
+    "noPostsYetBeThe": "No posts yet. Be the first to share something!",
+    "share": "Share"
+  },
+  "settings-screen": {
+    "about": "About",
+    "api": "API",
+    "changeTheSimulatorsLanguageIn": "Change the simulator's language in Settings › General › Language & Region.",
+    "language": "Language",
+    "preferences": "Preferences",
+    "pushNotifications": "Push notifications",
+    "settings": "Settings",
+    "version": "Version",
+    "weeklyNewsletter": "Weekly newsletter"
+  },
+  "shop-screen": {
+    "addToCart": "Add to cart",
+    "all": "All",
+    "backToShop": "‹ Back to shop",
+    "cancel": "Cancel",
+    "couldNotSave": "Could not save",
+    "description": "Description",
+    "editProduct": "Edit product",
+    "editingSavesToTheDatabase": "Editing saves to the database, so you can test what happens when content changes.",
+    "nothingHereYet": "Nothing here yet.",
+    "productName": "Product name",
+    "saveChanges": "Save changes",
+    "shop": "Shop"
+  },
+  "ui": {
+    "checkThatTheApiIs": "Check that the API is running, then try again.",
+    "couldntLoadThisPage": "Couldn't load this page",
+    "tryAgain": "Try again"
+  },
+  "updates-screen": {
+    "updates": "Updates",
+    "youreAllCaughtUp": "You're all caught up."
+  }
+}

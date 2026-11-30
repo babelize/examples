@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import { useState } from 'react';
 import { Alert, FlatList, Modal, Pressable, RefreshControl, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -8,6 +9,7 @@ import { Badge, Button, colors, LoadState, ScreenHeader, styles as ui } from '..
 const price = (n: number) => `$${n.toFixed(2)}`;
 
 function ProductDetail({ product, onClose, onSaved }: { product: Product; onClose: () => void; onSaved: () => void }) {
+  const { t } = useTranslation();
   const [editing, setEditing] = useState(false);
   const [name, setName] = useState(product.name);
   const [description, setDescription] = useState(product.description);
@@ -18,7 +20,7 @@ function ProductDetail({ product, onClose, onSaved }: { product: Product; onClos
       setEditing(false);
       onSaved();
     } catch (e) {
-      Alert.alert('Could not save', e instanceof Error ? e.message : String(e));
+      Alert.alert(t("shop-screen.couldNotSave"), e instanceof Error ? e.message : String(e));
     }
   };
 
@@ -26,27 +28,27 @@ function ProductDetail({ product, onClose, onSaved }: { product: Product; onClos
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg }}>
       <ScrollView contentContainerStyle={{ padding: 16, gap: 14 }}>
         <Pressable onPress={onClose}>
-          <Text style={s.back}>‹ Back to shop</Text>
+          <Text style={s.back}>{t("shop-screen.backToShop")}</Text>
         </Pressable>
         <Text style={s.bigEmoji}>{product.emoji}</Text>
         {product.badge ? <Badge>{product.badge}</Badge> : null}
         {editing ? (
           <>
-            <Text style={s.label}>Product name</Text>
+            <Text style={s.label}>{t("shop-screen.productName")}</Text>
             <TextInput style={s.input} value={name} onChangeText={setName} />
-            <Text style={s.label}>Description</Text>
+            <Text style={s.label}>{t("shop-screen.description")}</Text>
             <TextInput style={[s.input, { minHeight: 120 }]} value={description} onChangeText={setDescription} multiline />
-            <Button label="Save changes" onPress={save} />
-            <Button label="Cancel" kind="secondary" onPress={() => setEditing(false)} />
+            <Button label={t("shop-screen.saveChanges")} onPress={save} />
+            <Button label={t("shop-screen.cancel")} kind="secondary" onPress={() => setEditing(false)} />
           </>
         ) : (
           <>
             <Text style={s.detailName}>{product.name}</Text>
             <Text style={s.detailPrice}>{price(product.price)}</Text>
             <Text style={s.detailDescription}>{product.description}</Text>
-            <Button label="Add to cart" onPress={() => Alert.alert('Added to cart', `${product.name} is in your cart.`)} />
-            <Button label="Edit product" kind="secondary" onPress={() => setEditing(true)} />
-            <Text style={s.hint}>Editing saves to the database, so you can test what happens when content changes.</Text>
+            <Button label={t("shop-screen.addToCart")} onPress={() => Alert.alert('Added to cart', `${product.name} is in your cart.`)} />
+            <Button label={t("shop-screen.editProduct")} kind="secondary" onPress={() => setEditing(true)} />
+            <Text style={s.hint}>{t("shop-screen.editingSavesToTheDatabase")}</Text>
           </>
         )}
       </ScrollView>
@@ -55,6 +57,7 @@ function ProductDetail({ product, onClose, onSaved }: { product: Product; onClos
 }
 
 export function ShopScreen() {
+  const { t } = useTranslation();
   const [category, setCategory] = useState<string | undefined>();
   const [selected, setSelected] = useState<Product | null>(null);
   const categories = useLoad(api.categories);
@@ -68,10 +71,10 @@ export function ShopScreen() {
         keyExtractor={(p) => p.id}
         ListHeaderComponent={
           <>
-            <ScreenHeader title="Shop" subtitle={current?.description ?? 'Fresh coffee and gear, shipped to your door'} />
+            <ScreenHeader title={t("shop-screen.shop")} subtitle={current?.description ?? 'Fresh coffee and gear, shipped to your door'} />
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={s.chips}>
               <Pressable onPress={() => setCategory(undefined)} style={[s.chip, !category && s.chipActive]}>
-                <Text style={[s.chipText, !category && s.chipTextActive]}>All</Text>
+                <Text style={[s.chipText, !category && s.chipTextActive]}>{t("shop-screen.all")}</Text>
               </Pressable>
               {(categories.data ?? []).map((c) => (
                 <Pressable key={c.id} onPress={() => setCategory(c.id)} style={[s.chip, category === c.id && s.chipActive]}>
@@ -94,7 +97,7 @@ export function ShopScreen() {
             </View>
           </Pressable>
         )}
-        ListEmptyComponent={products.data ? <Text style={s.empty}>Nothing here yet.</Text> : <LoadState error={products.error} onRetry={products.refresh} />}
+        ListEmptyComponent={products.data ? <Text style={s.empty}>{t("shop-screen.nothingHereYet")}</Text> : <LoadState error={products.error} onRetry={products.refresh} />}
         refreshControl={<RefreshControl refreshing={products.refreshing} onRefresh={products.refresh} />}
       />
       <Modal visible={!!selected} animationType="slide" onRequestClose={() => setSelected(null)}>

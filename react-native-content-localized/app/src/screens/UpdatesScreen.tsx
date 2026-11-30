@@ -1,15 +1,17 @@
+import { useTranslation } from "react-i18next";
 import { FlatList, RefreshControl, StyleSheet, Text, View } from 'react-native';
 import { api } from '../api';
 import { useLoad } from '../useLoad';
 import { Badge, colors, LoadState, ScreenHeader, styles as ui } from '../ui';
 
 export function UpdatesScreen() {
+  const { t } = useTranslation();
   const { data, error, refreshing, refresh } = useLoad(api.announcements);
   return (
     <FlatList
       data={data ?? []}
       keyExtractor={(a) => a.id}
-      ListHeaderComponent={<ScreenHeader title="Updates" subtitle="News from the Northwind team" />}
+      ListHeaderComponent={<ScreenHeader title={t("updates-screen.updates")} subtitle="News from the Northwind team" />}
       renderItem={({ item }) => (
         <View style={[ui.card, { gap: 8 }]}>
           <View style={s.row}>
@@ -20,7 +22,7 @@ export function UpdatesScreen() {
           <Text style={s.body}>{item.body}</Text>
         </View>
       )}
-      ListEmptyComponent={data ? <Text style={s.empty}>You're all caught up.</Text> : <LoadState error={error} onRetry={refresh} />}
+      ListEmptyComponent={data ? <Text style={s.empty}>{t("updates-screen.youreAllCaughtUp")}</Text> : <LoadState error={error} onRetry={refresh} />}
       refreshControl={<RefreshControl refreshing={refreshing} onRefresh={refresh} />}
     />
   );

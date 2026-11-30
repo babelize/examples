@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "dir": "ltr",
+    "language": "de"
+  },
+  "feed-screen": {
+    "feed": "Feed",
+    "likes": "♥ {itemLikes, plural, one {# „Like“} other {# „Likes“}}",
+    "noPostsYetBeThe": "Noch keine Beiträge. Teile als Erster etwas!",
+    "share": "Teilen"
+  },
+  "settings-screen": {
+    "about": "Über",
+    "api": "API",
+    "changeTheSimulatorsLanguageIn": "Ändere die Sprache des Simulators unter Einstellungen › Allgemein › Sprache & Region.",
+    "language": "Sprache",
+    "preferences": "Präferenzen",
+    "pushNotifications": "Push-Benachrichtigungen",
+    "settings": "Einstellungen",
+    "version": "Version",
+    "weeklyNewsletter": "Wöchentlicher Newsletter"
+  },
+  "shop-screen": {
+    "addToCart": "In den Warenkorb",
+    "all": "Alle",
+    "backToShop": "‹ Zurück zum Shop",
+    "cancel": "Abbrechen",
+    "couldNotSave": "Speichern fehlgeschlagen",
+    "description": "Beschreibung",
+    "editProduct": "Produkt bearbeiten",
+    "editingSavesToTheDatabase": "Änderungen werden in der Datenbank gespeichert, sodass du testen kannst, was bei Inhaltsänderungen passiert.",
+    "nothingHereYet": "Hier gibt es noch nichts.",
+    "productName": "Produktname",
+    "saveChanges": "Änderungen speichern",
+    "shop": "Shop"
+  },
+  "ui": {
+    "checkThatTheApiIs": "Überprüfe, ob die API läuft, und versuche es dann noch einmal.",
+    "couldntLoadThisPage": "Diese Seite konnte nicht geladen werden",
+    "tryAgain": "Erneut versuchen"
+  },
+  "updates-screen": {
+    "updates": "Aktualisierungen",
+    "youreAllCaughtUp": "Du bist auf dem neuesten Stand."
+  }
+}
